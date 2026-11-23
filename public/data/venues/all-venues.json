@@ -1,5 +1,5 @@
 {
-  "generatedAtISO": "2026-11-21T03:42:17.743Z",
+  "generatedAtISO": "2026-11-23T22:23:35.072Z",
   "shows": [
     {
       "showId": "91429860",
@@ -400,21 +400,6 @@
       ]
     },
     {
-      "showId": "af645744",
-      "dateISO": "2026-11-20",
-      "startTime": "9:00 PM",
-      "venueId": "the-chapel",
-      "venueName": "The Chapel",
-      "showUrl": "https://wl.seetickets.us/event/maddie-zahm/694208?afflky=TheChapel",
-      "sourceUrl": "https://thechapelsf.com/music/?list1page=1",
-      "headliners": [
-        "MADDIE ZAHM"
-      ],
-      "openers": [
-        "OSTON"
-      ]
-    },
-    {
       "showId": "21b4875d",
       "dateISO": "2026-11-20",
       "startTime": "9:00 PM",
@@ -427,21 +412,6 @@
       ],
       "openers": [
         "Quedronol"
-      ]
-    },
-    {
-      "showId": "17a541e9",
-      "dateISO": "2026-11-21",
-      "startTime": "9:00 PM",
-      "venueId": "the-chapel",
-      "venueName": "The Chapel",
-      "showUrl": "https://wl.seetickets.us/event/poi-dog-pondering/705787?afflky=TheChapel",
-      "sourceUrl": "https://thechapelsf.com/music/?list1page=1",
-      "headliners": [
-        "Poi Dog Pondering"
-      ],
-      "openers": [
-        "Archer Monk"
       ]
     },
     {
@@ -1597,6 +1567,19 @@
       "openers": [
         "Valley Wolf"
       ]
+    },
+    {
+      "showId": "d1039771",
+      "dateISO": "2027-01-28",
+      "startTime": "8:30 PM",
+      "venueId": "the-chapel",
+      "venueName": "The Chapel",
+      "showUrl": "https://wl.seetickets.us/event/Ty-Segall/712222?afflky=TheChapel",
+      "sourceUrl": "https://thechapelsf.com/music/?list1page=1",
+      "headliners": [
+        "Ty Segall"
+      ],
+      "openers": []
     },
     {
       "showId": "eba5cb06",
