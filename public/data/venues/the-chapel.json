@@ -4,8 +4,23 @@
     "name": "The Chapel",
     "calendarUrl": "https://thechapelsf.com/music/?list1page=1"
   },
-  "generatedAtISO": "2026-11-23T22:23:31.166Z",
+  "generatedAtISO": "2026-11-25T02:53:49.835Z",
   "shows": [
+    {
+      "showId": "19b29fca",
+      "dateISO": "2026-11-25",
+      "startTime": "8:00 PM",
+      "venueId": "the-chapel",
+      "venueName": "The Chapel",
+      "showUrl": "https://wl.seetickets.us/event/black-out-wednesday-with-coldsf-and-joog/712569?afflky=TheChapel",
+      "sourceUrl": "https://thechapelsf.com/music/?list1page=1",
+      "headliners": [
+        "Black Out Wednesday"
+      ],
+      "openers": [
+        "COLDSF & JOOG"
+      ]
+    },
     {
       "showId": "c6bb98b7",
       "dateISO": "2026-11-25",

@@ -1,5 +1,5 @@
 {
-  "generatedAtISO": "2026-11-23T22:23:35.072Z",
+  "generatedAtISO": "2026-11-25T02:54:03.301Z",
   "shows": [
     {
       "showId": "91429860",
@@ -400,36 +400,6 @@
       ]
     },
     {
-      "showId": "21b4875d",
-      "dateISO": "2026-11-20",
-      "startTime": "9:00 PM",
-      "venueId": "the-independent",
-      "venueName": "The Independent",
-      "showUrl": "https://www.theindependentsf.com/tm-event/nickcheo-the-tour-the-movie/",
-      "sourceUrl": "https://www.theindependentsf.com",
-      "headliners": [
-        "@NICKCHEO the *TOUR* the *MOVIE*"
-      ],
-      "openers": [
-        "Quedronol"
-      ]
-    },
-    {
-      "showId": "47574fdf",
-      "dateISO": "2026-11-21",
-      "startTime": "9:00 PM",
-      "venueId": "the-independent",
-      "venueName": "The Independent",
-      "showUrl": "https://www.theindependentsf.com/tm-event/q-marsden/",
-      "sourceUrl": "https://www.theindependentsf.com",
-      "headliners": [
-        "Q Marsden"
-      ],
-      "openers": [
-        "RAHM"
-      ]
-    },
-    {
       "showId": "bdb6fbd3",
       "dateISO": "2026-11-22",
       "startTime": "8:00 PM",
@@ -443,18 +413,18 @@
       "openers": []
     },
     {
-      "showId": "1a0517af",
-      "dateISO": "2026-11-22",
+      "showId": "19b29fca",
+      "dateISO": "2026-11-25",
       "startTime": "8:00 PM",
-      "venueId": "the-independent",
-      "venueName": "The Independent",
-      "showUrl": "https://www.theindependentsf.com/tm-event/mark-william-lewis/",
-      "sourceUrl": "https://www.theindependentsf.com",
+      "venueId": "the-chapel",
+      "venueName": "The Chapel",
+      "showUrl": "https://wl.seetickets.us/event/black-out-wednesday-with-coldsf-and-joog/712569?afflky=TheChapel",
+      "sourceUrl": "https://thechapelsf.com/music/?list1page=1",
       "headliners": [
-        "Mark William Lewis"
+        "Black Out Wednesday"
       ],
       "openers": [
-        "claire rousay"
+        "COLDSF & JOOG"
       ]
     },
     {
@@ -700,19 +670,6 @@
       "openers": [
         "Kisser"
       ]
-    },
-    {
-      "showId": "b33e986d",
-      "dateISO": "2026-12-07",
-      "startTime": "8:00 PM",
-      "venueId": "the-independent",
-      "venueName": "The Independent",
-      "showUrl": "https://www.theindependentsf.com/tm-event/lazer-dim-700/",
-      "sourceUrl": "https://www.theindependentsf.com",
-      "headliners": [
-        "Lazer Dim 700"
-      ],
-      "openers": []
     },
     {
       "showId": "3265634e",
