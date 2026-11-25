@@ -1,5 +1,5 @@
 {
-  "generatedAtISO": "2026-11-25T02:54:03.301Z",
+  "generatedAtISO": "2026-11-25T21:26:12.870Z",
   "shows": [
     {
       "showId": "91429860",
@@ -418,14 +418,12 @@
       "startTime": "8:00 PM",
       "venueId": "the-chapel",
       "venueName": "The Chapel",
-      "showUrl": "https://wl.seetickets.us/event/black-out-wednesday-with-coldsf-and-joog/712569?afflky=TheChapel",
+      "showUrl": "https://wl.seetickets.us/event/coldsf-joog/712569?afflky=TheChapel",
       "sourceUrl": "https://thechapelsf.com/music/?list1page=1",
       "headliners": [
-        "Black Out Wednesday"
+        "COLDSF, JOOG"
       ],
-      "openers": [
-        "COLDSF & JOOG"
-      ]
+      "openers": []
     },
     {
       "showId": "c6bb98b7",
@@ -1255,7 +1253,7 @@
         "Nora Brown"
       ],
       "openers": [
-        "Stephanie Coleman"
+        "Hannah Lee Thompson"
       ]
     },
     {
