@@ -4,7 +4,7 @@
     "name": "The Chapel",
     "calendarUrl": "https://thechapelsf.com/music/?list1page=1"
   },
-  "generatedAtISO": "2026-11-25T21:25:59.706Z",
+  "generatedAtISO": "2026-11-26T03:53:30.825Z",
   "shows": [
     {
       "showId": "19b29fca",
@@ -37,7 +37,7 @@
     {
       "showId": "77e7597a",
       "dateISO": "2026-11-27",
-      "startTime": "8:00 PM",
+      "startTime": "8:30 PM",
       "venueId": "the-chapel",
       "venueName": "The Chapel",
       "showUrl": "https://wl.seetickets.us/event/sleepless-nights-xx-a-tribute-to-gram-parsons/707714?afflky=TheChapel",
