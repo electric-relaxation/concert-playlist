@@ -4,72 +4,8 @@
     "name": "The Chapel",
     "calendarUrl": "https://thechapelsf.com/music/?list1page=1"
   },
-  "generatedAtISO": "2026-11-26T03:53:30.825Z",
+  "generatedAtISO": "2026-11-30T23:53:04.978Z",
   "shows": [
-    {
-      "showId": "19b29fca",
-      "dateISO": "2026-11-25",
-      "startTime": "8:00 PM",
-      "venueId": "the-chapel",
-      "venueName": "The Chapel",
-      "showUrl": "https://wl.seetickets.us/event/coldsf-joog/712569?afflky=TheChapel",
-      "sourceUrl": "https://thechapelsf.com/music/?list1page=1",
-      "headliners": [
-        "COLDSF, JOOG"
-      ],
-      "openers": []
-    },
-    {
-      "showId": "c6bb98b7",
-      "dateISO": "2026-11-25",
-      "startTime": "8:00 PM",
-      "venueId": "the-chapel",
-      "venueName": "The Chapel",
-      "showUrl": "https://wl.seetickets.us/event/moonalice/708306?afflky=TheChapel",
-      "sourceUrl": "https://thechapelsf.com/music/?list1page=1",
-      "headliners": [
-        "Moonalice"
-      ],
-      "openers": [
-        "Mad Alchemy Liquid Light Show"
-      ]
-    },
-    {
-      "showId": "77e7597a",
-      "dateISO": "2026-11-27",
-      "startTime": "8:30 PM",
-      "venueId": "the-chapel",
-      "venueName": "The Chapel",
-      "showUrl": "https://wl.seetickets.us/event/sleepless-nights-xx-a-tribute-to-gram-parsons/707714?afflky=TheChapel",
-      "sourceUrl": "https://thechapelsf.com/music/?list1page=1",
-      "headliners": [
-        "Sleepless Nights XX: A Tribute to Gram Parsons"
-      ],
-      "openers": [
-        "Aaron Burnham & the Brushfires",
-        "Bar Fight",
-        "Brian Mello & the Afterglow",
-        "Country Risqué",
-        "East Bay Breeze",
-        "Nashville Honeymoon",
-        "Paula Frazer & Tarnation",
-        "Penelope Houston & the Jailbirds",
-        "Sweet Chariot"
-      ]
-    },
-    {
-      "showId": "cbd7fa13",
-      "dateISO": "2026-11-28",
-      "startTime": "9:00 PM",
-      "venueId": "the-chapel",
-      "venueName": "The Chapel",
-      "showUrl": "https://wl.seetickets.us/event/Petty-Theft/705785?afflky=TheChapel",
-      "sourceUrl": "https://thechapelsf.com/music/?list1page=1",
-      "headliners": [
-        "Petty Theft"
-      ],
-      "openers": []
-    },
     {
       "showId": "9c34808d",
       "dateISO": "2026-12-01",
@@ -419,7 +355,9 @@
       "headliners": [
         "The Milk Carton Kids"
       ],
-      "openers": []
+      "openers": [
+        "Paper Wings"
+      ]
     },
     {
       "showId": "86186cf3",
