@@ -4,7 +4,7 @@
     "name": "The Chapel",
     "calendarUrl": "https://thechapelsf.com/music/?list1page=1"
   },
-  "generatedAtISO": "2026-11-30T23:53:04.978Z",
+  "generatedAtISO": "2026-12-02T12:10:05.716Z",
   "shows": [
     {
       "showId": "9c34808d",
@@ -451,6 +451,19 @@
       "sourceUrl": "https://thechapelsf.com/music/?list1page=1",
       "headliners": [
         "The Music of Tom Verlaine"
+      ],
+      "openers": []
+    },
+    {
+      "showId": "e894315d",
+      "dateISO": "2027-03-26",
+      "startTime": "9:00 PM",
+      "venueId": "the-chapel",
+      "venueName": "The Chapel",
+      "showUrl": "https://wl.seetickets.us/event/karen-y-los-remedios/712484?afflky=TheChapel",
+      "sourceUrl": "https://thechapelsf.com/music/?list1page=1",
+      "headliners": [
+        "Karen y Los Remedios"
       ],
       "openers": []
     },

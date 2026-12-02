@@ -4,23 +4,8 @@
     "name": "The Independent",
     "calendarUrl": "https://www.theindependentsf.com"
   },
-  "generatedAtISO": "2026-11-30T23:53:04.978Z",
+  "generatedAtISO": "2026-12-02T12:10:05.716Z",
   "shows": [
-    {
-      "showId": "1fe87b8a",
-      "dateISO": "2026-11-30",
-      "startTime": "8:00 PM",
-      "venueId": "the-independent",
-      "venueName": "The Independent",
-      "showUrl": "https://www.theindependentsf.com/tm-event/unkle/",
-      "sourceUrl": "https://www.theindependentsf.com",
-      "headliners": [
-        "UNKLE"
-      ],
-      "openers": [
-        "FRVNKDELGVDO"
-      ]
-    },
     {
       "showId": "c8b7f6ad",
       "dateISO": "2026-12-02",
@@ -294,6 +279,19 @@
         "Eternal Wave",
         "Jamsoe"
       ]
+    },
+    {
+      "showId": "5e3eaef5",
+      "dateISO": "2026-12-30",
+      "startTime": "9:00 PM",
+      "venueId": "the-independent",
+      "venueName": "The Independent",
+      "showUrl": "https://www.theindependentsf.com/tm-event/thievery-corporation-2/",
+      "sourceUrl": "https://www.theindependentsf.com",
+      "headliners": [
+        "Thievery Corporation"
+      ],
+      "openers": []
     },
     {
       "showId": "fd6684e7",
@@ -849,6 +847,19 @@
       "openers": []
     },
     {
+      "showId": "b4043677",
+      "dateISO": "2027-02-28",
+      "startTime": "8:00 PM",
+      "venueId": "the-independent",
+      "venueName": "The Independent",
+      "showUrl": "https://www.theindependentsf.com/tm-event/laila/",
+      "sourceUrl": "https://www.theindependentsf.com",
+      "headliners": [
+        "Laila!"
+      ],
+      "openers": []
+    },
+    {
       "showId": "071fcca4",
       "dateISO": "2027-03-01",
       "startTime": "8:00 PM",
@@ -1011,6 +1022,19 @@
       "sourceUrl": "https://www.theindependentsf.com",
       "headliners": [
         "sophia stel"
+      ],
+      "openers": []
+    },
+    {
+      "showId": "105741dc",
+      "dateISO": "2027-03-20",
+      "startTime": "9:00 PM",
+      "venueId": "the-independent",
+      "venueName": "The Independent",
+      "showUrl": "https://www.theindependentsf.com/tm-event/electric-feels-5/",
+      "sourceUrl": "https://www.theindependentsf.com",
+      "headliners": [
+        "Electric Feels"
       ],
       "openers": []
     },
@@ -1353,6 +1377,19 @@
       "sourceUrl": "https://www.theindependentsf.com",
       "headliners": [
         "NSQK"
+      ],
+      "openers": []
+    },
+    {
+      "showId": "64800600",
+      "dateISO": "2027-06-17",
+      "startTime": "8:00 PM",
+      "venueId": "the-independent",
+      "venueName": "The Independent",
+      "showUrl": "https://www.theindependentsf.com/tm-event/natanya/",
+      "sourceUrl": "https://www.theindependentsf.com",
+      "headliners": [
+        "Natanya"
       ],
       "openers": []
     },

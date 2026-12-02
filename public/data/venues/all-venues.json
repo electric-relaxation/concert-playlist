@@ -1,5 +1,5 @@
 {
-  "generatedAtISO": "2026-11-30T23:53:08.245Z",
+  "generatedAtISO": "2026-12-02T12:10:08.728Z",
   "shows": [
     {
       "showId": "91429860",
@@ -411,21 +411,6 @@
         "QENDRESA"
       ],
       "openers": []
-    },
-    {
-      "showId": "1fe87b8a",
-      "dateISO": "2026-11-30",
-      "startTime": "8:00 PM",
-      "venueId": "the-independent",
-      "venueName": "The Independent",
-      "showUrl": "https://www.theindependentsf.com/tm-event/unkle/",
-      "sourceUrl": "https://www.theindependentsf.com",
-      "headliners": [
-        "UNKLE"
-      ],
-      "openers": [
-        "FRVNKDELGVDO"
-      ]
     },
     {
       "showId": "9c34808d",
@@ -944,6 +929,19 @@
       "sourceUrl": "https://thechapelsf.com/music/?list1page=1",
       "headliners": [
         "Chuck Prophet"
+      ],
+      "openers": []
+    },
+    {
+      "showId": "5e3eaef5",
+      "dateISO": "2026-12-30",
+      "startTime": "9:00 PM",
+      "venueId": "the-independent",
+      "venueName": "The Independent",
+      "showUrl": "https://www.theindependentsf.com/tm-event/thievery-corporation-2/",
+      "sourceUrl": "https://www.theindependentsf.com",
+      "headliners": [
+        "Thievery Corporation"
       ],
       "openers": []
     },
@@ -1832,6 +1830,19 @@
       "openers": []
     },
     {
+      "showId": "b4043677",
+      "dateISO": "2027-02-28",
+      "startTime": "8:00 PM",
+      "venueId": "the-independent",
+      "venueName": "The Independent",
+      "showUrl": "https://www.theindependentsf.com/tm-event/laila/",
+      "sourceUrl": "https://www.theindependentsf.com",
+      "headliners": [
+        "Laila!"
+      ],
+      "openers": []
+    },
+    {
       "showId": "071fcca4",
       "dateISO": "2027-03-01",
       "startTime": "8:00 PM",
@@ -2052,6 +2063,19 @@
       "openers": []
     },
     {
+      "showId": "105741dc",
+      "dateISO": "2027-03-20",
+      "startTime": "9:00 PM",
+      "venueId": "the-independent",
+      "venueName": "The Independent",
+      "showUrl": "https://www.theindependentsf.com/tm-event/electric-feels-5/",
+      "sourceUrl": "https://www.theindependentsf.com",
+      "headliners": [
+        "Electric Feels"
+      ],
+      "openers": []
+    },
+    {
       "showId": "1039a440",
       "dateISO": "2027-03-24",
       "startTime": "7:30 PM",
@@ -2080,6 +2104,19 @@
       "openers": [
         "Olivia Barton"
       ]
+    },
+    {
+      "showId": "e894315d",
+      "dateISO": "2027-03-26",
+      "startTime": "9:00 PM",
+      "venueId": "the-chapel",
+      "venueName": "The Chapel",
+      "showUrl": "https://wl.seetickets.us/event/karen-y-los-remedios/712484?afflky=TheChapel",
+      "sourceUrl": "https://thechapelsf.com/music/?list1page=1",
+      "headliners": [
+        "Karen y Los Remedios"
+      ],
+      "openers": []
     },
     {
       "showId": "f62b2b25",
@@ -2489,6 +2526,19 @@
       "sourceUrl": "https://www.theindependentsf.com",
       "headliners": [
         "NSQK"
+      ],
+      "openers": []
+    },
+    {
+      "showId": "64800600",
+      "dateISO": "2027-06-17",
+      "startTime": "8:00 PM",
+      "venueId": "the-independent",
+      "venueName": "The Independent",
+      "showUrl": "https://www.theindependentsf.com/tm-event/natanya/",
+      "sourceUrl": "https://www.theindependentsf.com",
+      "headliners": [
+        "Natanya"
       ],
       "openers": []
     },
