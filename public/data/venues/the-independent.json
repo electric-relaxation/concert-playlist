@@ -4,24 +4,8 @@
     "name": "The Independent",
     "calendarUrl": "https://www.theindependentsf.com"
   },
-  "generatedAtISO": "2026-12-02T12:10:05.716Z",
+  "generatedAtISO": "2026-12-03T15:31:28.809Z",
   "shows": [
-    {
-      "showId": "c8b7f6ad",
-      "dateISO": "2026-12-02",
-      "startTime": "8:00 PM",
-      "venueId": "the-independent",
-      "venueName": "The Independent",
-      "showUrl": "https://www.theindependentsf.com/tm-event/the-buttertones/",
-      "sourceUrl": "https://www.theindependentsf.com",
-      "headliners": [
-        "The Buttertones"
-      ],
-      "openers": [
-        "Alex Vile",
-        "Goldtooth"
-      ]
-    },
     {
       "showId": "cc19efa9",
       "dateISO": "2026-12-03",
@@ -142,21 +126,6 @@
       ],
       "openers": [
         "MUTTLEE"
-      ]
-    },
-    {
-      "showId": "62fc07cc",
-      "dateISO": "2026-12-12",
-      "startTime": "9:00 PM",
-      "venueId": "the-independent",
-      "venueName": "The Independent",
-      "showUrl": "https://www.theindependentsf.com/tm-event/the-olllam/",
-      "sourceUrl": "https://www.theindependentsf.com",
-      "headliners": [
-        "the olllam"
-      ],
-      "openers": [
-        "Roni Kaspi"
       ]
     },
     {
@@ -735,6 +704,19 @@
       "openers": []
     },
     {
+      "showId": "3191a576",
+      "dateISO": "2027-02-18",
+      "startTime": "8:00 PM",
+      "venueId": "the-independent",
+      "venueName": "The Independent",
+      "showUrl": "https://www.theindependentsf.com/tm-event/empress-of/",
+      "sourceUrl": "https://www.theindependentsf.com",
+      "headliners": [
+        "Empress Of"
+      ],
+      "openers": []
+    },
+    {
       "showId": "ac2f490c",
       "dateISO": "2027-02-19",
       "startTime": "9:00 PM",
@@ -957,6 +939,22 @@
         "Temper City"
       ],
       "openers": []
+    },
+    {
+      "showId": "4624df8d",
+      "dateISO": "2027-03-10",
+      "startTime": "8:00 PM",
+      "venueId": "the-independent",
+      "venueName": "The Independent",
+      "showUrl": "https://www.theindependentsf.com/tm-event/beach-weather/",
+      "sourceUrl": "https://www.theindependentsf.com",
+      "headliners": [
+        "Beach Weather"
+      ],
+      "openers": [
+        "Kid Sistr",
+        "Little Image"
+      ]
     },
     {
       "showId": "b5ccdb15",
