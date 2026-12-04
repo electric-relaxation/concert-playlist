@@ -4,7 +4,7 @@
     "name": "The Chapel",
     "calendarUrl": "https://thechapelsf.com/music/?list1page=1"
   },
-  "generatedAtISO": "2026-12-04T08:50:24.473Z",
+  "generatedAtISO": "2026-12-04T17:39:12.861Z",
   "shows": [
     {
       "showId": "3f4697ae",
@@ -494,6 +494,19 @@
       "openers": []
     },
     {
+      "showId": "d876d5b3",
+      "dateISO": "2027-03-27",
+      "startTime": "9:00 PM",
+      "venueId": "the-chapel",
+      "venueName": "The Chapel",
+      "showUrl": "https://wl.seetickets.us/event/victor-jones/713004?afflky=TheChapel",
+      "sourceUrl": "https://thechapelsf.com/music/?list1page=1",
+      "headliners": [
+        "Victor Jones"
+      ],
+      "openers": []
+    },
+    {
       "showId": "53bed47f",
       "dateISO": "2027-04-02",
       "startTime": "8:30 PM",
@@ -578,6 +591,19 @@
       "openers": [
         "Native Sun"
       ]
+    },
+    {
+      "showId": "856946ae",
+      "dateISO": "2027-05-16",
+      "startTime": "8:00 PM",
+      "venueId": "the-chapel",
+      "venueName": "The Chapel",
+      "showUrl": "https://wl.seetickets.us/event/the-felice-brothers/712216?afflky=TheChapel",
+      "sourceUrl": "https://thechapelsf.com/music/?list1page=1",
+      "headliners": [
+        "The Felice Brothers"
+      ],
+      "openers": []
     },
     {
       "showId": "68e24e8f",
