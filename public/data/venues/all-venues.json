@@ -1,5 +1,5 @@
 {
-  "generatedAtISO": "2026-12-03T15:31:33.056Z",
+  "generatedAtISO": "2026-12-04T08:50:27.417Z",
   "shows": [
     {
       "showId": "91429860",
@@ -413,19 +413,6 @@
       "openers": []
     },
     {
-      "showId": "9c34808d",
-      "dateISO": "2026-12-01",
-      "startTime": "8:00 PM",
-      "venueId": "the-chapel",
-      "venueName": "The Chapel",
-      "showUrl": "https://wl.seetickets.us/event/gauri-b-years-in-the-breaking/700616?afflky=TheChapel",
-      "sourceUrl": "https://thechapelsf.com/music/?list1page=1",
-      "headliners": [
-        "GAURI B: YEARS IN THE BREAKING"
-      ],
-      "openers": []
-    },
-    {
       "showId": "013dc169",
       "dateISO": "2026-12-02",
       "startTime": "8:00 PM",
@@ -485,6 +472,19 @@
       "openers": [
         "Cathedral Bells"
       ]
+    },
+    {
+      "showId": "3f4697ae",
+      "dateISO": "2026-12-05",
+      "startTime": "9:00 PM",
+      "venueId": "the-chapel",
+      "venueName": "The Chapel",
+      "showUrl": "https://wl.seetickets.us/event/guapi/713487?afflky=TheChapel",
+      "sourceUrl": "https://thechapelsf.com/music/?list1page=1",
+      "headliners": [
+        "GUAPI"
+      ],
+      "openers": []
     },
     {
       "showId": "dc575c4d",
@@ -1659,6 +1659,19 @@
       "openers": []
     },
     {
+      "showId": "ed2f6b50",
+      "dateISO": "2027-02-19",
+      "startTime": "8:30 PM",
+      "venueId": "the-chapel",
+      "venueName": "The Chapel",
+      "showUrl": "https://wl.seetickets.us/event/sun-ra-arkestra/713260?afflky=TheChapel",
+      "sourceUrl": "https://thechapelsf.com/music/?list1page=1",
+      "headliners": [
+        "SUN RA ARKESTRA"
+      ],
+      "openers": []
+    },
+    {
       "showId": "8fd7eeed",
       "dateISO": "2027-02-19",
       "startTime": "9:00 PM",
@@ -1687,6 +1700,19 @@
       "openers": [
         "Maggie Koerner"
       ]
+    },
+    {
+      "showId": "e4f04ad9",
+      "dateISO": "2027-02-20",
+      "startTime": "8:30 PM",
+      "venueId": "the-chapel",
+      "venueName": "The Chapel",
+      "showUrl": "https://wl.seetickets.us/event/sun-ra-arkestra/713261?afflky=TheChapel",
+      "sourceUrl": "https://thechapelsf.com/music/?list1page=1",
+      "headliners": [
+        "SUN RA ARKESTRA"
+      ],
+      "openers": []
     },
     {
       "showId": "a54272ae",
@@ -1921,7 +1947,9 @@
       "headliners": [
         "Temper City"
       ],
-      "openers": []
+      "openers": [
+        "Fifteen0eight"
+      ]
     },
     {
       "showId": "4624df8d",

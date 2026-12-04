@@ -4,18 +4,18 @@
     "name": "The Chapel",
     "calendarUrl": "https://thechapelsf.com/music/?list1page=1"
   },
-  "generatedAtISO": "2026-12-02T12:10:05.716Z",
+  "generatedAtISO": "2026-12-04T08:50:24.473Z",
   "shows": [
     {
-      "showId": "9c34808d",
-      "dateISO": "2026-12-01",
-      "startTime": "8:00 PM",
+      "showId": "3f4697ae",
+      "dateISO": "2026-12-05",
+      "startTime": "9:00 PM",
       "venueId": "the-chapel",
       "venueName": "The Chapel",
-      "showUrl": "https://wl.seetickets.us/event/gauri-b-years-in-the-breaking/700616?afflky=TheChapel",
+      "showUrl": "https://wl.seetickets.us/event/guapi/713487?afflky=TheChapel",
       "sourceUrl": "https://thechapelsf.com/music/?list1page=1",
       "headliners": [
-        "GAURI B: YEARS IN THE BREAKING"
+        "GUAPI"
       ],
       "openers": []
     },
@@ -373,6 +373,32 @@
       "openers": [
         "Spacemoth"
       ]
+    },
+    {
+      "showId": "ed2f6b50",
+      "dateISO": "2027-02-19",
+      "startTime": "8:30 PM",
+      "venueId": "the-chapel",
+      "venueName": "The Chapel",
+      "showUrl": "https://wl.seetickets.us/event/sun-ra-arkestra/713260?afflky=TheChapel",
+      "sourceUrl": "https://thechapelsf.com/music/?list1page=1",
+      "headliners": [
+        "SUN RA ARKESTRA"
+      ],
+      "openers": []
+    },
+    {
+      "showId": "e4f04ad9",
+      "dateISO": "2027-02-20",
+      "startTime": "8:30 PM",
+      "venueId": "the-chapel",
+      "venueName": "The Chapel",
+      "showUrl": "https://wl.seetickets.us/event/sun-ra-arkestra/713261?afflky=TheChapel",
+      "sourceUrl": "https://thechapelsf.com/music/?list1page=1",
+      "headliners": [
+        "SUN RA ARKESTRA"
+      ],
+      "openers": []
     },
     {
       "showId": "75fa46b4",

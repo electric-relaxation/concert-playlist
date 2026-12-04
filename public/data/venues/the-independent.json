@@ -4,7 +4,7 @@
     "name": "The Independent",
     "calendarUrl": "https://www.theindependentsf.com"
   },
-  "generatedAtISO": "2026-12-03T15:31:28.809Z",
+  "generatedAtISO": "2026-12-04T08:50:24.473Z",
   "shows": [
     {
       "showId": "cc19efa9",
@@ -938,7 +938,9 @@
       "headliners": [
         "Temper City"
       ],
-      "openers": []
+      "openers": [
+        "Fifteen0eight"
+      ]
     },
     {
       "showId": "4624df8d",
