@@ -4,7 +4,7 @@
     "name": "The Chapel",
     "calendarUrl": "https://thechapelsf.com/music/?list1page=1"
   },
-  "generatedAtISO": "2026-12-04T17:39:12.861Z",
+  "generatedAtISO": "2026-12-05T00:30:56.963Z",
   "shows": [
     {
       "showId": "3f4697ae",
@@ -637,7 +637,7 @@
       "startTime": "8:30 PM",
       "venueId": "the-chapel",
       "venueName": "The Chapel",
-      "showUrl": "https://wl.seetickets.us/event/OSEES/709829?afflky=TheChapel",
+      "showUrl": "https://wl.seetickets.us/event/osees/709829?afflky=TheChapel",
       "sourceUrl": "https://thechapelsf.com/music/?list1page=1",
       "headliners": [
         "OSEES"

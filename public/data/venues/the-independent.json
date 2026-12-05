@@ -4,23 +4,8 @@
     "name": "The Independent",
     "calendarUrl": "https://www.theindependentsf.com"
   },
-  "generatedAtISO": "2026-12-04T08:50:24.473Z",
+  "generatedAtISO": "2026-12-05T00:30:56.963Z",
   "shows": [
-    {
-      "showId": "cc19efa9",
-      "dateISO": "2026-12-03",
-      "startTime": "8:00 PM",
-      "venueId": "the-independent",
-      "venueName": "The Independent",
-      "showUrl": "https://www.theindependentsf.com/tm-event/meek/",
-      "sourceUrl": "https://www.theindependentsf.com",
-      "headliners": [
-        "MEEK"
-      ],
-      "openers": [
-        "The Blushes"
-      ]
-    },
     {
       "showId": "892b9b8d",
       "dateISO": "2026-12-04",
@@ -825,19 +810,6 @@
       "sourceUrl": "https://www.theindependentsf.com",
       "headliners": [
         "MC4D"
-      ],
-      "openers": []
-    },
-    {
-      "showId": "b4043677",
-      "dateISO": "2027-02-28",
-      "startTime": "8:00 PM",
-      "venueId": "the-independent",
-      "venueName": "The Independent",
-      "showUrl": "https://www.theindependentsf.com/tm-event/laila/",
-      "sourceUrl": "https://www.theindependentsf.com",
-      "headliners": [
-        "Laila!"
       ],
       "openers": []
     },
