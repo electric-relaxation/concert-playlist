@@ -4,23 +4,8 @@
     "name": "The Chapel",
     "calendarUrl": "https://thechapelsf.com/music/?list1page=1"
   },
-  "generatedAtISO": "2026-12-08T03:56:30.475Z",
+  "generatedAtISO": "2026-12-08T15:09:46.273Z",
   "shows": [
-    {
-      "showId": "f8913335",
-      "dateISO": "2026-12-07",
-      "startTime": "8:00 PM",
-      "venueId": "the-chapel",
-      "venueName": "The Chapel",
-      "showUrl": "https://wl.seetickets.us/event/buck-meek/681148?afflky=TheChapel",
-      "sourceUrl": "https://thechapelsf.com/music/?list1page=1",
-      "headliners": [
-        "Buck Meek"
-      ],
-      "openers": [
-        "Kisser"
-      ]
-    },
     {
       "showId": "3265634e",
       "dateISO": "2026-12-08",
@@ -362,6 +347,19 @@
       "openers": [
         "Spacemoth"
       ]
+    },
+    {
+      "showId": "9cc9ed2f",
+      "dateISO": "2027-02-16",
+      "startTime": "8:00 PM",
+      "venueId": "the-chapel",
+      "venueName": "The Chapel",
+      "showUrl": "https://wl.seetickets.us/event/gatta-morta/713887?afflky=TheChapel",
+      "sourceUrl": "https://thechapelsf.com/music/?list1page=1",
+      "headliners": [
+        "Gatta Morta"
+      ],
+      "openers": []
     },
     {
       "showId": "ed2f6b50",
