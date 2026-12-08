@@ -1,5 +1,5 @@
 {
-  "generatedAtISO": "2026-12-05T00:31:00.323Z",
+  "generatedAtISO": "2026-12-08T03:56:33.455Z",
   "shows": [
     {
       "showId": "91429860",
@@ -429,21 +429,6 @@
       ]
     },
     {
-      "showId": "892b9b8d",
-      "dateISO": "2026-12-04",
-      "startTime": "9:00 PM",
-      "venueId": "the-independent",
-      "venueName": "The Independent",
-      "showUrl": "https://www.theindependentsf.com/tm-event/nirosta-steel/",
-      "sourceUrl": "https://www.theindependentsf.com",
-      "headliners": [
-        "Nirosta Steel"
-      ],
-      "openers": [
-        "John Errol"
-      ]
-    },
-    {
       "showId": "9a17aba6",
       "dateISO": "2026-12-05",
       "startTime": "9:00 PM",
@@ -456,51 +441,6 @@
       ],
       "openers": [
         "Cathedral Bells"
-      ]
-    },
-    {
-      "showId": "3f4697ae",
-      "dateISO": "2026-12-05",
-      "startTime": "9:00 PM",
-      "venueId": "the-chapel",
-      "venueName": "The Chapel",
-      "showUrl": "https://wl.seetickets.us/event/guapi/713487?afflky=TheChapel",
-      "sourceUrl": "https://thechapelsf.com/music/?list1page=1",
-      "headliners": [
-        "GUAPI"
-      ],
-      "openers": []
-    },
-    {
-      "showId": "dc575c4d",
-      "dateISO": "2026-12-05",
-      "startTime": "9:00 PM",
-      "venueId": "the-independent",
-      "venueName": "The Independent",
-      "showUrl": "https://www.theindependentsf.com/tm-event/dragon-smoke-2/",
-      "sourceUrl": "https://www.theindependentsf.com",
-      "headliners": [
-        "Dragon Smoke"
-      ],
-      "openers": [
-        "DJ Harry Duncan",
-        "The Heeters"
-      ]
-    },
-    {
-      "showId": "efb5b8de",
-      "dateISO": "2026-12-06",
-      "startTime": "8:00 PM",
-      "venueId": "the-independent",
-      "venueName": "The Independent",
-      "showUrl": "https://www.theindependentsf.com/tm-event/fireworks/",
-      "sourceUrl": "https://www.theindependentsf.com",
-      "headliners": [
-        "Fireworks"
-      ],
-      "openers": [
-        "Holy Blade",
-        "Stateside"
       ]
     },
     {
@@ -884,7 +824,9 @@
       "headliners": [
         "Chuck Prophet"
       ],
-      "openers": []
+      "openers": [
+        "Kelly McFarling"
+      ]
     },
     {
       "showId": "5e3eaef5",
@@ -1781,6 +1723,19 @@
       "openers": []
     },
     {
+      "showId": "50145783",
+      "dateISO": "2027-02-26",
+      "startTime": "9:00 PM",
+      "venueId": "the-chapel",
+      "venueName": "The Chapel",
+      "showUrl": "https://wl.seetickets.us/event/brainstory-and-pearl-and-the-oysters/712994?afflky=TheChapel",
+      "sourceUrl": "https://thechapelsf.com/music/?list1page=1",
+      "headliners": [
+        "Brainstory and Pearl & The Oysters"
+      ],
+      "openers": []
+    },
+    {
       "showId": "3878a88b",
       "dateISO": "2027-02-26",
       "startTime": "9:00 PM",
@@ -2070,6 +2025,19 @@
       "sourceUrl": "https://www.theindependentsf.com",
       "headliners": [
         "Electric Feels"
+      ],
+      "openers": []
+    },
+    {
+      "showId": "05d6d2f8",
+      "dateISO": "2027-03-23",
+      "startTime": "8:00 PM",
+      "venueId": "the-independent",
+      "venueName": "The Independent",
+      "showUrl": "https://www.theindependentsf.com/tm-event/bayaan/",
+      "sourceUrl": "https://www.theindependentsf.com",
+      "headliners": [
+        "Bayaan"
       ],
       "openers": []
     },

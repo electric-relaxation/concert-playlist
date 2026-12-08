@@ -4,55 +4,8 @@
     "name": "The Independent",
     "calendarUrl": "https://www.theindependentsf.com"
   },
-  "generatedAtISO": "2026-12-05T00:30:56.963Z",
+  "generatedAtISO": "2026-12-08T03:56:30.475Z",
   "shows": [
-    {
-      "showId": "892b9b8d",
-      "dateISO": "2026-12-04",
-      "startTime": "9:00 PM",
-      "venueId": "the-independent",
-      "venueName": "The Independent",
-      "showUrl": "https://www.theindependentsf.com/tm-event/nirosta-steel/",
-      "sourceUrl": "https://www.theindependentsf.com",
-      "headliners": [
-        "Nirosta Steel"
-      ],
-      "openers": [
-        "John Errol"
-      ]
-    },
-    {
-      "showId": "dc575c4d",
-      "dateISO": "2026-12-05",
-      "startTime": "9:00 PM",
-      "venueId": "the-independent",
-      "venueName": "The Independent",
-      "showUrl": "https://www.theindependentsf.com/tm-event/dragon-smoke-2/",
-      "sourceUrl": "https://www.theindependentsf.com",
-      "headliners": [
-        "Dragon Smoke"
-      ],
-      "openers": [
-        "DJ Harry Duncan",
-        "The Heeters"
-      ]
-    },
-    {
-      "showId": "efb5b8de",
-      "dateISO": "2026-12-06",
-      "startTime": "8:00 PM",
-      "venueId": "the-independent",
-      "venueName": "The Independent",
-      "showUrl": "https://www.theindependentsf.com/tm-event/fireworks/",
-      "sourceUrl": "https://www.theindependentsf.com",
-      "headliners": [
-        "Fireworks"
-      ],
-      "openers": [
-        "Holy Blade",
-        "Stateside"
-      ]
-    },
     {
       "showId": "b0947ba4",
       "dateISO": "2026-12-08",
@@ -1007,6 +960,19 @@
       "sourceUrl": "https://www.theindependentsf.com",
       "headliners": [
         "Electric Feels"
+      ],
+      "openers": []
+    },
+    {
+      "showId": "05d6d2f8",
+      "dateISO": "2027-03-23",
+      "startTime": "8:00 PM",
+      "venueId": "the-independent",
+      "venueName": "The Independent",
+      "showUrl": "https://www.theindependentsf.com/tm-event/bayaan/",
+      "sourceUrl": "https://www.theindependentsf.com",
+      "headliners": [
+        "Bayaan"
       ],
       "openers": []
     },

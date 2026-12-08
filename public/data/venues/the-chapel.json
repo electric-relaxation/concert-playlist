@@ -4,21 +4,8 @@
     "name": "The Chapel",
     "calendarUrl": "https://thechapelsf.com/music/?list1page=1"
   },
-  "generatedAtISO": "2026-12-05T00:30:56.963Z",
+  "generatedAtISO": "2026-12-08T03:56:30.475Z",
   "shows": [
-    {
-      "showId": "3f4697ae",
-      "dateISO": "2026-12-05",
-      "startTime": "9:00 PM",
-      "venueId": "the-chapel",
-      "venueName": "The Chapel",
-      "showUrl": "https://wl.seetickets.us/event/guapi/713487?afflky=TheChapel",
-      "sourceUrl": "https://thechapelsf.com/music/?list1page=1",
-      "headliners": [
-        "GUAPI"
-      ],
-      "openers": []
-    },
     {
       "showId": "f8913335",
       "dateISO": "2026-12-07",
@@ -136,7 +123,9 @@
       "headliners": [
         "Chuck Prophet"
       ],
-      "openers": []
+      "openers": [
+        "Kelly McFarling"
+      ]
     },
     {
       "showId": "244a5fc1",
@@ -410,6 +399,19 @@
       "sourceUrl": "https://thechapelsf.com/music/?list1page=1",
       "headliners": [
         "Sylvie"
+      ],
+      "openers": []
+    },
+    {
+      "showId": "50145783",
+      "dateISO": "2027-02-26",
+      "startTime": "9:00 PM",
+      "venueId": "the-chapel",
+      "venueName": "The Chapel",
+      "showUrl": "https://wl.seetickets.us/event/brainstory-and-pearl-and-the-oysters/712994?afflky=TheChapel",
+      "sourceUrl": "https://thechapelsf.com/music/?list1page=1",
+      "headliners": [
+        "Brainstory and Pearl & The Oysters"
       ],
       "openers": []
     },
