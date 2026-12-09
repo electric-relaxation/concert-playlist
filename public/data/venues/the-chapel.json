@@ -4,7 +4,7 @@
     "name": "The Chapel",
     "calendarUrl": "https://thechapelsf.com/music/?list1page=1"
   },
-  "generatedAtISO": "2026-12-08T15:09:46.273Z",
+  "generatedAtISO": "2026-12-09T01:35:44.050Z",
   "shows": [
     {
       "showId": "3265634e",
@@ -304,6 +304,19 @@
       "openers": []
     },
     {
+      "showId": "5f9aa95b",
+      "dateISO": "2027-02-06",
+      "startTime": "8:30 PM",
+      "venueId": "the-chapel",
+      "venueName": "The Chapel",
+      "showUrl": "https://wl.seetickets.us/event/marty-oreilly/713193?afflky=TheChapel",
+      "sourceUrl": "https://thechapelsf.com/music/?list1page=1",
+      "headliners": [
+        "Marty O’Reilly"
+      ],
+      "openers": []
+    },
+    {
       "showId": "ba356308",
       "dateISO": "2027-02-09",
       "startTime": "8:00 PM",
@@ -481,6 +494,19 @@
       "openers": []
     },
     {
+      "showId": "170d8104",
+      "dateISO": "2027-03-24",
+      "startTime": "8:00 PM",
+      "venueId": "the-chapel",
+      "venueName": "The Chapel",
+      "showUrl": "https://wl.seetickets.us/event/delicate-steve/712209?afflky=TheChapel",
+      "sourceUrl": "https://thechapelsf.com/music/?list1page=1",
+      "headliners": [
+        "Delicate Steve"
+      ],
+      "openers": []
+    },
+    {
       "showId": "e894315d",
       "dateISO": "2027-03-26",
       "startTime": "9:00 PM",
@@ -539,6 +565,21 @@
       ]
     },
     {
+      "showId": "79c99ac5",
+      "dateISO": "2027-04-09",
+      "startTime": "9:00 PM",
+      "venueId": "the-chapel",
+      "venueName": "The Chapel",
+      "showUrl": "https://wl.seetickets.us/event/robert-lester-folsom-music-and-dreams-50th-anniversary-tour/712397?afflky=TheChapel",
+      "sourceUrl": "https://thechapelsf.com/music/?list1page=1",
+      "headliners": [
+        "Robert Lester Folsom: Music and Dreams 50th Anniversary Tour"
+      ],
+      "openers": [
+        "Alex Amen"
+      ]
+    },
+    {
       "showId": "dddcc0fc",
       "dateISO": "2027-04-29",
       "startTime": "8:00 PM",
@@ -575,7 +616,9 @@
       "headliners": [
         "Dirty Projectors (solo)"
       ],
-      "openers": []
+      "openers": [
+        "Maia Friedman"
+      ]
     },
     {
       "showId": "989245f1",

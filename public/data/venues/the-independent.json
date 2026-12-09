@@ -4,7 +4,7 @@
     "name": "The Independent",
     "calendarUrl": "https://www.theindependentsf.com"
   },
-  "generatedAtISO": "2026-12-08T03:56:30.475Z",
+  "generatedAtISO": "2026-12-09T01:35:44.050Z",
   "shows": [
     {
       "showId": "b0947ba4",
@@ -396,7 +396,7 @@
         "The Stinkfoot Orchestra"
       ],
       "openers": [
-        "featuring Napoleon Murphy Brock"
+        "Napoleon Murphy Brock"
       ]
     },
     {
@@ -925,6 +925,22 @@
       ]
     },
     {
+      "showId": "84d7c937",
+      "dateISO": "2027-03-14",
+      "startTime": "8:00 PM",
+      "venueId": "the-independent",
+      "venueName": "The Independent",
+      "showUrl": "https://www.theindependentsf.com/tm-event/colemine-revue/",
+      "sourceUrl": "https://www.theindependentsf.com",
+      "headliners": [
+        "Colemine Revue"
+      ],
+      "openers": [
+        "Kendra Morris",
+        "Taylor Williams"
+      ]
+    },
+    {
       "showId": "56217071",
       "dateISO": "2027-03-15",
       "startTime": "8:00 PM",
@@ -1157,6 +1173,19 @@
       "openers": []
     },
     {
+      "showId": "bce79eb7",
+      "dateISO": "2027-04-16",
+      "startTime": "9:00 PM",
+      "venueId": "the-independent",
+      "venueName": "The Independent",
+      "showUrl": "https://www.theindependentsf.com/tm-event/okonski/",
+      "sourceUrl": "https://www.theindependentsf.com",
+      "headliners": [
+        "Okonski"
+      ],
+      "openers": []
+    },
+    {
       "showId": "6461d542",
       "dateISO": "2027-04-19",
       "startTime": "8:00 PM",
@@ -1185,12 +1214,40 @@
       "openers": []
     },
     {
+      "showId": "795245b7",
+      "dateISO": "2027-04-27",
+      "startTime": "8:00 PM",
+      "venueId": "the-independent",
+      "venueName": "The Independent",
+      "showUrl": "https://www.theindependentsf.com/tm-event/forager/",
+      "sourceUrl": "https://www.theindependentsf.com",
+      "headliners": [
+        "FORAGER"
+      ],
+      "openers": []
+    },
+    {
       "showId": "3930f280",
       "dateISO": "2027-05-07",
       "startTime": "9:00 PM",
       "venueId": "the-independent",
       "venueName": "The Independent",
       "showUrl": "https://www.theindependentsf.com/tm-event/racing-mount-pleasant/",
+      "sourceUrl": "https://www.theindependentsf.com",
+      "headliners": [
+        "Racing Mount Pleasant"
+      ],
+      "openers": [
+        "Dutch Interior"
+      ]
+    },
+    {
+      "showId": "049da682",
+      "dateISO": "2027-05-08",
+      "startTime": "9:00 PM",
+      "venueId": "the-independent",
+      "venueName": "The Independent",
+      "showUrl": "https://www.theindependentsf.com/tm-event/racing-mount-pleasant-2/",
       "sourceUrl": "https://www.theindependentsf.com",
       "headliners": [
         "Racing Mount Pleasant"

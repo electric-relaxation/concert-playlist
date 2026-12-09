@@ -1,5 +1,5 @@
 {
-  "generatedAtISO": "2026-12-08T15:09:49.523Z",
+  "generatedAtISO": "2026-12-09T01:35:47.367Z",
   "shows": [
     {
       "showId": "91429860",
@@ -1200,7 +1200,7 @@
         "The Stinkfoot Orchestra"
       ],
       "openers": [
-        "featuring Napoleon Murphy Brock"
+        "Napoleon Murphy Brock"
       ]
     },
     {
@@ -1392,6 +1392,19 @@
       "sourceUrl": "https://www.theindependentsf.com",
       "headliners": [
         "Odezenne"
+      ],
+      "openers": []
+    },
+    {
+      "showId": "5f9aa95b",
+      "dateISO": "2027-02-06",
+      "startTime": "8:30 PM",
+      "venueId": "the-chapel",
+      "venueName": "The Chapel",
+      "showUrl": "https://wl.seetickets.us/event/marty-oreilly/713193?afflky=TheChapel",
+      "sourceUrl": "https://thechapelsf.com/music/?list1page=1",
+      "headliners": [
+        "Marty O’Reilly"
       ],
       "openers": []
     },
@@ -1947,6 +1960,22 @@
       ]
     },
     {
+      "showId": "84d7c937",
+      "dateISO": "2027-03-14",
+      "startTime": "8:00 PM",
+      "venueId": "the-independent",
+      "venueName": "The Independent",
+      "showUrl": "https://www.theindependentsf.com/tm-event/colemine-revue/",
+      "sourceUrl": "https://www.theindependentsf.com",
+      "headliners": [
+        "Colemine Revue"
+      ],
+      "openers": [
+        "Kendra Morris",
+        "Taylor Williams"
+      ]
+    },
+    {
       "showId": "56217071",
       "dateISO": "2027-03-15",
       "startTime": "8:00 PM",
@@ -2053,6 +2082,19 @@
       "openers": [
         "lighthearted"
       ]
+    },
+    {
+      "showId": "170d8104",
+      "dateISO": "2027-03-24",
+      "startTime": "8:00 PM",
+      "venueId": "the-chapel",
+      "venueName": "The Chapel",
+      "showUrl": "https://wl.seetickets.us/event/delicate-steve/712209?afflky=TheChapel",
+      "sourceUrl": "https://thechapelsf.com/music/?list1page=1",
+      "headliners": [
+        "Delicate Steve"
+      ],
+      "openers": []
     },
     {
       "showId": "015c7829",
@@ -2265,6 +2307,21 @@
       ]
     },
     {
+      "showId": "79c99ac5",
+      "dateISO": "2027-04-09",
+      "startTime": "9:00 PM",
+      "venueId": "the-chapel",
+      "venueName": "The Chapel",
+      "showUrl": "https://wl.seetickets.us/event/robert-lester-folsom-music-and-dreams-50th-anniversary-tour/712397?afflky=TheChapel",
+      "sourceUrl": "https://thechapelsf.com/music/?list1page=1",
+      "headliners": [
+        "Robert Lester Folsom: Music and Dreams 50th Anniversary Tour"
+      ],
+      "openers": [
+        "Alex Amen"
+      ]
+    },
+    {
       "showId": "5a22693a",
       "dateISO": "2027-04-09",
       "startTime": "9:00 PM",
@@ -2287,6 +2344,19 @@
       "sourceUrl": "https://www.theindependentsf.com",
       "headliners": [
         "Clap Your Hands Say Yeah"
+      ],
+      "openers": []
+    },
+    {
+      "showId": "bce79eb7",
+      "dateISO": "2027-04-16",
+      "startTime": "9:00 PM",
+      "venueId": "the-independent",
+      "venueName": "The Independent",
+      "showUrl": "https://www.theindependentsf.com/tm-event/okonski/",
+      "sourceUrl": "https://www.theindependentsf.com",
+      "headliners": [
+        "Okonski"
       ],
       "openers": []
     },
@@ -2315,6 +2385,19 @@
       "sourceUrl": "https://www.theindependentsf.com",
       "headliners": [
         "Gurriers"
+      ],
+      "openers": []
+    },
+    {
+      "showId": "795245b7",
+      "dateISO": "2027-04-27",
+      "startTime": "8:00 PM",
+      "venueId": "the-independent",
+      "venueName": "The Independent",
+      "showUrl": "https://www.theindependentsf.com/tm-event/forager/",
+      "sourceUrl": "https://www.theindependentsf.com",
+      "headliners": [
+        "FORAGER"
       ],
       "openers": []
     },
@@ -2360,6 +2443,21 @@
       ]
     },
     {
+      "showId": "049da682",
+      "dateISO": "2027-05-08",
+      "startTime": "9:00 PM",
+      "venueId": "the-independent",
+      "venueName": "The Independent",
+      "showUrl": "https://www.theindependentsf.com/tm-event/racing-mount-pleasant-2/",
+      "sourceUrl": "https://www.theindependentsf.com",
+      "headliners": [
+        "Racing Mount Pleasant"
+      ],
+      "openers": [
+        "Dutch Interior"
+      ]
+    },
+    {
       "showId": "77b1a089",
       "dateISO": "2027-05-09",
       "startTime": "8:00 PM",
@@ -2396,7 +2494,9 @@
       "headliners": [
         "Dirty Projectors (solo)"
       ],
-      "openers": []
+      "openers": [
+        "Maia Friedman"
+      ]
     },
     {
       "showId": "989245f1",
