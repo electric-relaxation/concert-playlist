@@ -4,23 +4,8 @@
     "name": "The Independent",
     "calendarUrl": "https://www.theindependentsf.com"
   },
-  "generatedAtISO": "2026-12-10T05:25:52.096Z",
+  "generatedAtISO": "2026-12-10T21:48:43.804Z",
   "shows": [
-    {
-      "showId": "acb677cb",
-      "dateISO": "2026-12-09",
-      "startTime": "8:00 PM",
-      "venueId": "the-independent",
-      "venueName": "The Independent",
-      "showUrl": "https://www.theindependentsf.com/tm-event/feeble-little-horse/",
-      "sourceUrl": "https://www.theindependentsf.com",
-      "headliners": [
-        "feeble little horse"
-      ],
-      "openers": [
-        "MOP"
-      ]
-    },
     {
       "showId": "033f56b5",
       "dateISO": "2026-12-10",
@@ -183,7 +168,9 @@
       "headliners": [
         "Thievery Corporation"
       ],
-      "openers": []
+      "openers": [
+        "Alex Unger"
+      ]
     },
     {
       "showId": "fd6684e7",
@@ -196,7 +183,9 @@
       "headliners": [
         "Thievery Corporation"
       ],
-      "openers": []
+      "openers": [
+        "Alex Unger"
+      ]
     },
     {
       "showId": "f6b1df1c",
@@ -797,6 +786,22 @@
       ]
     },
     {
+      "showId": "2ef8aefd",
+      "dateISO": "2027-03-05",
+      "startTime": "9:00 PM",
+      "venueId": "the-independent",
+      "venueName": "The Independent",
+      "showUrl": "https://www.theindependentsf.com/tm-event/mild-universe/",
+      "sourceUrl": "https://www.theindependentsf.com",
+      "headliners": [
+        "Mild Universe"
+      ],
+      "openers": [
+        "Skyway Man",
+        "Theodor"
+      ]
+    },
+    {
       "showId": "44e5bd28",
       "dateISO": "2027-03-06",
       "startTime": "9:00 PM",
@@ -950,6 +955,19 @@
       "sourceUrl": "https://www.theindependentsf.com",
       "headliners": [
         "sophia stel"
+      ],
+      "openers": []
+    },
+    {
+      "showId": "211ab8a0",
+      "dateISO": "2027-03-19",
+      "startTime": "9:00 PM",
+      "venueId": "the-independent",
+      "venueName": "The Independent",
+      "showUrl": "https://www.theindependentsf.com/tm-event/bay-ledges/",
+      "sourceUrl": "https://www.theindependentsf.com",
+      "headliners": [
+        "Bay Ledges"
       ],
       "openers": []
     },

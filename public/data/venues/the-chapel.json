@@ -4,7 +4,7 @@
     "name": "The Chapel",
     "calendarUrl": "https://thechapelsf.com/music/?list1page=1"
   },
-  "generatedAtISO": "2026-12-10T05:25:52.096Z",
+  "generatedAtISO": "2026-12-10T21:48:43.804Z",
   "shows": [
     {
       "showId": "3265634e",
@@ -111,6 +111,19 @@
       "openers": [
         "Kelly McFarling"
       ]
+    },
+    {
+      "showId": "74504699",
+      "dateISO": "2026-12-30",
+      "startTime": "8:00 PM",
+      "venueId": "the-chapel",
+      "venueName": "The Chapel",
+      "showUrl": "https://wl.seetickets.us/event/scientist/714434?afflky=TheChapel",
+      "sourceUrl": "https://thechapelsf.com/music/?list1page=1",
+      "headliners": [
+        "Scientist"
+      ],
+      "openers": []
     },
     {
       "showId": "244a5fc1",
@@ -567,6 +580,19 @@
       ]
     },
     {
+      "showId": "606ce0b5",
+      "dateISO": "2027-04-04",
+      "startTime": "7:00 PM",
+      "venueId": "the-chapel",
+      "venueName": "The Chapel",
+      "showUrl": "https://wl.seetickets.us/event/justb-k-pop-rave-2027-or-north-america-tour/713603?afflky=TheChapel",
+      "sourceUrl": "https://thechapelsf.com/music/?list1page=1",
+      "headliners": [
+        "JUSTB — K-POP RAVE 2027 | NORTH AMERICA TOUR"
+      ],
+      "openers": []
+    },
+    {
       "showId": "03ccfa5b",
       "dateISO": "2027-04-06",
       "startTime": "7:00 PM",
@@ -621,6 +647,19 @@
       "sourceUrl": "https://thechapelsf.com/music/?list1page=1",
       "headliners": [
         "Jean-Michel Blais"
+      ],
+      "openers": []
+    },
+    {
+      "showId": "43c89769",
+      "dateISO": "2027-05-07",
+      "startTime": "9:00 PM",
+      "venueId": "the-chapel",
+      "venueName": "The Chapel",
+      "showUrl": "https://wl.seetickets.us/event/heathen-axe/714432?afflky=TheChapel",
+      "sourceUrl": "https://thechapelsf.com/music/?list1page=1",
+      "headliners": [
+        "Heathen Axe"
       ],
       "openers": []
     },
