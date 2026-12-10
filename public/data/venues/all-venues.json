@@ -1,5 +1,5 @@
 {
-  "generatedAtISO": "2026-12-09T14:05:48.923Z",
+  "generatedAtISO": "2026-12-10T05:25:55.204Z",
   "shows": [
     {
       "showId": "91429860",
@@ -444,21 +444,6 @@
       ]
     },
     {
-      "showId": "b0947ba4",
-      "dateISO": "2026-12-08",
-      "startTime": "8:00 PM",
-      "venueId": "the-independent",
-      "venueName": "The Independent",
-      "showUrl": "https://www.theindependentsf.com/tm-event/wishy/",
-      "sourceUrl": "https://www.theindependentsf.com",
-      "headliners": [
-        "Wishy"
-      ],
-      "openers": [
-        "The Umbrellas"
-      ]
-    },
-    {
       "showId": "a7a5ae68",
       "dateISO": "2026-12-09",
       "startTime": "8:00 PM",
@@ -880,7 +865,9 @@
       "headliners": [
         "SHĀHERI"
       ],
-      "openers": []
+      "openers": [
+        "BOLERO!"
+      ]
     },
     {
       "showId": "b7362182",
@@ -987,7 +974,9 @@
         "Swirlies"
       ],
       "openers": [
-        "Seko"
+        "DJ Andy Cabic",
+        "Seko",
+        "Visuals by Zack Rodell"
       ]
     },
     {
@@ -2027,7 +2016,9 @@
       "headliners": [
         "Helena Deland"
       ],
-      "openers": []
+      "openers": [
+        "Le Ren"
+      ]
     },
     {
       "showId": "baa6d98f",
@@ -2220,6 +2211,21 @@
         "Rikas"
       ],
       "openers": []
+    },
+    {
+      "showId": "b918462b",
+      "dateISO": "2027-04-03",
+      "startTime": "9:00 PM",
+      "venueId": "the-chapel",
+      "venueName": "The Chapel",
+      "showUrl": "https://wl.seetickets.us/event/gyedu-blay-ambolley/713597?afflky=TheChapel",
+      "sourceUrl": "https://thechapelsf.com/music/?list1page=1",
+      "headliners": [
+        "Gyedu-Blay Ambolley"
+      ],
+      "openers": [
+        "Orchestra Gold"
+      ]
     },
     {
       "showId": "e6a63835",
@@ -2524,7 +2530,9 @@
       "headliners": [
         "Peel Dream Magazine"
       ],
-      "openers": []
+      "openers": [
+        "Jawdropped"
+      ]
     },
     {
       "showId": "856946ae",

@@ -4,7 +4,7 @@
     "name": "The Chapel",
     "calendarUrl": "https://thechapelsf.com/music/?list1page=1"
   },
-  "generatedAtISO": "2026-12-09T14:05:45.524Z",
+  "generatedAtISO": "2026-12-10T05:25:52.096Z",
   "shows": [
     {
       "showId": "3265634e",
@@ -188,7 +188,9 @@
         "Swirlies"
       ],
       "openers": [
-        "Seko"
+        "DJ Andy Cabic",
+        "Seko",
+        "Visuals by Zack Rodell"
       ]
     },
     {
@@ -478,7 +480,9 @@
       "headliners": [
         "Helena Deland"
       ],
-      "openers": []
+      "openers": [
+        "Le Ren"
+      ]
     },
     {
       "showId": "baa6d98f",
@@ -545,6 +549,21 @@
       ],
       "openers": [
         "Pure Hex"
+      ]
+    },
+    {
+      "showId": "b918462b",
+      "dateISO": "2027-04-03",
+      "startTime": "9:00 PM",
+      "venueId": "the-chapel",
+      "venueName": "The Chapel",
+      "showUrl": "https://wl.seetickets.us/event/gyedu-blay-ambolley/713597?afflky=TheChapel",
+      "sourceUrl": "https://thechapelsf.com/music/?list1page=1",
+      "headliners": [
+        "Gyedu-Blay Ambolley"
+      ],
+      "openers": [
+        "Orchestra Gold"
       ]
     },
     {

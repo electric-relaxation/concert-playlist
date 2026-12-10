@@ -4,23 +4,8 @@
     "name": "The Independent",
     "calendarUrl": "https://www.theindependentsf.com"
   },
-  "generatedAtISO": "2026-12-09T01:35:44.050Z",
+  "generatedAtISO": "2026-12-10T05:25:52.096Z",
   "shows": [
-    {
-      "showId": "b0947ba4",
-      "dateISO": "2026-12-08",
-      "startTime": "8:00 PM",
-      "venueId": "the-independent",
-      "venueName": "The Independent",
-      "showUrl": "https://www.theindependentsf.com/tm-event/wishy/",
-      "sourceUrl": "https://www.theindependentsf.com",
-      "headliners": [
-        "Wishy"
-      ],
-      "openers": [
-        "The Umbrellas"
-      ]
-    },
     {
       "showId": "acb677cb",
       "dateISO": "2026-12-09",
@@ -224,7 +209,9 @@
       "headliners": [
         "SHĀHERI"
       ],
-      "openers": []
+      "openers": [
+        "BOLERO!"
+      ]
     },
     {
       "showId": "b7362182",
@@ -1293,7 +1280,9 @@
       "headliners": [
         "Peel Dream Magazine"
       ],
-      "openers": []
+      "openers": [
+        "Jawdropped"
+      ]
     },
     {
       "showId": "9fcb06cb",
