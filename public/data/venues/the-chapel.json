@@ -4,11 +4,11 @@
     "name": "The Chapel",
     "calendarUrl": "https://thechapelsf.com/music/?list1page=1"
   },
-  "generatedAtISO": "2026-12-10T21:48:43.804Z",
+  "generatedAtISO": "2026-12-12T20:27:29.296Z",
   "shows": [
     {
       "showId": "3265634e",
-      "dateISO": "2026-12-11",
+      "dateISO": "2026-12-12",
       "startTime": "8:00 PM",
       "venueId": "the-chapel",
       "venueName": "The Chapel",
