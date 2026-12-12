@@ -1,5 +1,5 @@
 {
-  "generatedAtISO": "2026-12-10T21:48:47.847Z",
+  "generatedAtISO": "2026-12-12T04:57:54.888Z",
   "shows": [
     {
       "showId": "91429860",
@@ -469,21 +469,6 @@
       ],
       "openers": [
         "Downey Chase"
-      ]
-    },
-    {
-      "showId": "033f56b5",
-      "dateISO": "2026-12-10",
-      "startTime": "8:00 PM",
-      "venueId": "the-independent",
-      "venueName": "The Independent",
-      "showUrl": "https://www.theindependentsf.com/tm-event/feeble-little-horse-with-mop/",
-      "sourceUrl": "https://www.theindependentsf.com",
-      "headliners": [
-        "feeble little horse"
-      ],
-      "openers": [
-        "MOP"
       ]
     },
     {
@@ -1667,7 +1652,10 @@
       "headliners": [
         "Lady Radiator"
       ],
-      "openers": []
+      "openers": [
+        "BRAYTON",
+        "Lorraine"
+      ]
     },
     {
       "showId": "75fa46b4",
