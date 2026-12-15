@@ -4,7 +4,7 @@
     "name": "The Chapel",
     "calendarUrl": "https://thechapelsf.com/music/?list1page=1"
   },
-  "generatedAtISO": "2026-12-14T00:36:07.898Z",
+  "generatedAtISO": "2026-12-15T12:23:57.031Z",
   "shows": [
     {
       "showId": "3265634e",
@@ -466,6 +466,21 @@
         "76th Street"
       ],
       "openers": []
+    },
+    {
+      "showId": "951d8f08",
+      "dateISO": "2027-03-12",
+      "startTime": "9:00 PM",
+      "venueId": "the-chapel",
+      "venueName": "The Chapel",
+      "showUrl": "https://wl.seetickets.us/event/gwenifer-raymond/714536?afflky=TheChapel",
+      "sourceUrl": "https://thechapelsf.com/music/?list1page=1",
+      "headliners": [
+        "Gwenifer Raymond"
+      ],
+      "openers": [
+        "Beefheart & McQuinn"
+      ]
     },
     {
       "showId": "3a558afb",

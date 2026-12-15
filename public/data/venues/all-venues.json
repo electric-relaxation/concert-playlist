@@ -1,5 +1,5 @@
 {
-  "generatedAtISO": "2026-12-14T00:36:20.849Z",
+  "generatedAtISO": "2026-12-15T12:24:00.448Z",
   "shows": [
     {
       "showId": "91429860",
@@ -485,21 +485,6 @@
       "openers": []
     },
     {
-      "showId": "19b3be9c",
-      "dateISO": "2026-12-11",
-      "startTime": "9:00 PM",
-      "venueId": "the-independent",
-      "venueName": "The Independent",
-      "showUrl": "https://www.theindependentsf.com/tm-event/the-bobby-lees/",
-      "sourceUrl": "https://www.theindependentsf.com",
-      "headliners": [
-        "THE BOBBY LEES"
-      ],
-      "openers": [
-        "MUTTLEE"
-      ]
-    },
-    {
       "showId": "6739c40e",
       "dateISO": "2026-12-12",
       "startTime": "8:45 PM",
@@ -513,36 +498,6 @@
       "openers": [
         "Badvril",
         "Stargirl Mare"
-      ]
-    },
-    {
-      "showId": "1563ed15",
-      "dateISO": "2026-12-13",
-      "startTime": "8:00 PM",
-      "venueId": "the-independent",
-      "venueName": "The Independent",
-      "showUrl": "https://www.theindependentsf.com/tm-event/swervedriver-raise-at-35/",
-      "sourceUrl": "https://www.theindependentsf.com",
-      "headliners": [
-        "Swervedriver raise at 35"
-      ],
-      "openers": [
-        "Bleary Eyed"
-      ]
-    },
-    {
-      "showId": "ebac9c1d",
-      "dateISO": "2026-12-14",
-      "startTime": "8:00 PM",
-      "venueId": "the-independent",
-      "venueName": "The Independent",
-      "showUrl": "https://www.theindependentsf.com/tm-event/willi-carlisle-2/",
-      "sourceUrl": "https://www.theindependentsf.com",
-      "headliners": [
-        "Willi Carlisle"
-      ],
-      "openers": [
-        "Amelia Day"
       ]
     },
     {
@@ -1793,7 +1748,9 @@
       "headliners": [
         "Vincent Lima"
       ],
-      "openers": []
+      "openers": [
+        "Anna Hamilton"
+      ]
     },
     {
       "showId": "d454fd1d",
@@ -1925,6 +1882,21 @@
         "SML"
       ],
       "openers": []
+    },
+    {
+      "showId": "951d8f08",
+      "dateISO": "2027-03-12",
+      "startTime": "9:00 PM",
+      "venueId": "the-chapel",
+      "venueName": "The Chapel",
+      "showUrl": "https://wl.seetickets.us/event/gwenifer-raymond/714536?afflky=TheChapel",
+      "sourceUrl": "https://thechapelsf.com/music/?list1page=1",
+      "headliners": [
+        "Gwenifer Raymond"
+      ],
+      "openers": [
+        "Beefheart & McQuinn"
+      ]
     },
     {
       "showId": "c876f299",
@@ -2326,7 +2298,9 @@
       "headliners": [
         "Gus Dapperton"
       ],
-      "openers": []
+      "openers": [
+        "the booyah! kids"
+      ]
     },
     {
       "showId": "30a4c5bc",

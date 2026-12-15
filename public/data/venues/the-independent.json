@@ -4,53 +4,8 @@
     "name": "The Independent",
     "calendarUrl": "https://www.theindependentsf.com"
   },
-  "generatedAtISO": "2026-12-12T04:57:51.244Z",
+  "generatedAtISO": "2026-12-15T12:23:57.031Z",
   "shows": [
-    {
-      "showId": "19b3be9c",
-      "dateISO": "2026-12-11",
-      "startTime": "9:00 PM",
-      "venueId": "the-independent",
-      "venueName": "The Independent",
-      "showUrl": "https://www.theindependentsf.com/tm-event/the-bobby-lees/",
-      "sourceUrl": "https://www.theindependentsf.com",
-      "headliners": [
-        "THE BOBBY LEES"
-      ],
-      "openers": [
-        "MUTTLEE"
-      ]
-    },
-    {
-      "showId": "1563ed15",
-      "dateISO": "2026-12-13",
-      "startTime": "8:00 PM",
-      "venueId": "the-independent",
-      "venueName": "The Independent",
-      "showUrl": "https://www.theindependentsf.com/tm-event/swervedriver-raise-at-35/",
-      "sourceUrl": "https://www.theindependentsf.com",
-      "headliners": [
-        "Swervedriver raise at 35"
-      ],
-      "openers": [
-        "Bleary Eyed"
-      ]
-    },
-    {
-      "showId": "ebac9c1d",
-      "dateISO": "2026-12-14",
-      "startTime": "8:00 PM",
-      "venueId": "the-independent",
-      "venueName": "The Independent",
-      "showUrl": "https://www.theindependentsf.com/tm-event/willi-carlisle-2/",
-      "sourceUrl": "https://www.theindependentsf.com",
-      "headliners": [
-        "Willi Carlisle"
-      ],
-      "openers": [
-        "Amelia Day"
-      ]
-    },
     {
       "showId": "3117052a",
       "dateISO": "2026-12-15",
@@ -756,7 +711,9 @@
       "headliners": [
         "Vincent Lima"
       ],
-      "openers": []
+      "openers": [
+        "Anna Hamilton"
+      ]
     },
     {
       "showId": "d454fd1d",
@@ -1121,7 +1078,9 @@
       "headliners": [
         "Gus Dapperton"
       ],
-      "openers": []
+      "openers": [
+        "the booyah! kids"
+      ]
     },
     {
       "showId": "30a4c5bc",
