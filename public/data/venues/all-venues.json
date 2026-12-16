@@ -1,5 +1,5 @@
 {
-  "generatedAtISO": "2026-12-16T17:44:21.709Z",
+  "generatedAtISO": "2026-12-16T23:42:49.724Z",
   "shows": [
     {
       "showId": "91429860",
@@ -510,19 +510,6 @@
       "sourceUrl": "https://rickshawstop.com/calendar/",
       "headliners": [
         "RUBY HAUNT"
-      ],
-      "openers": []
-    },
-    {
-      "showId": "3265634e",
-      "dateISO": "2026-12-15",
-      "startTime": "8:00 PM",
-      "venueId": "the-chapel",
-      "venueName": "The Chapel",
-      "showUrl": "https://thechapelsf.com/private-events/",
-      "sourceUrl": "https://thechapelsf.com/music/?list1page=1",
-      "headliners": [
-        "Private Event"
       ],
       "openers": []
     },
@@ -1496,9 +1483,7 @@
       "headliners": [
         "Sawyer Hill"
       ],
-      "openers": [
-        "Never Ending Fall"
-      ]
+      "openers": []
     },
     {
       "showId": "110fb198",
@@ -1764,6 +1749,21 @@
       ],
       "openers": [
         "Al Olender"
+      ]
+    },
+    {
+      "showId": "dfc06dc9",
+      "dateISO": "2027-03-04",
+      "startTime": "8:00 PM",
+      "venueId": "the-chapel",
+      "venueName": "The Chapel",
+      "showUrl": "https://wl.seetickets.us/event/mick-turner-and-papa-m/714849?afflky=TheChapel",
+      "sourceUrl": "https://thechapelsf.com/music/?list1page=1",
+      "headliners": [
+        "Mick Turner and Papa M"
+      ],
+      "openers": [
+        "Josephine Foster"
       ]
     },
     {

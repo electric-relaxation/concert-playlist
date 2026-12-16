@@ -4,7 +4,7 @@
     "name": "The Independent",
     "calendarUrl": "https://www.theindependentsf.com"
   },
-  "generatedAtISO": "2026-12-16T17:44:18.867Z",
+  "generatedAtISO": "2026-12-16T23:42:46.511Z",
   "shows": [
     {
       "showId": "675f4639",
@@ -539,9 +539,7 @@
       "headliners": [
         "Sawyer Hill"
       ],
-      "openers": [
-        "Never Ending Fall"
-      ]
+      "openers": []
     },
     {
       "showId": "110fb198",

@@ -4,21 +4,8 @@
     "name": "The Chapel",
     "calendarUrl": "https://thechapelsf.com/music/?list1page=1"
   },
-  "generatedAtISO": "2026-12-16T06:17:02.626Z",
+  "generatedAtISO": "2026-12-16T23:42:46.511Z",
   "shows": [
-    {
-      "showId": "3265634e",
-      "dateISO": "2026-12-15",
-      "startTime": "8:00 PM",
-      "venueId": "the-chapel",
-      "venueName": "The Chapel",
-      "showUrl": "https://thechapelsf.com/private-events/",
-      "sourceUrl": "https://thechapelsf.com/music/?list1page=1",
-      "headliners": [
-        "Private Event"
-      ],
-      "openers": []
-    },
     {
       "showId": "09912a7a",
       "dateISO": "2026-12-16",
@@ -453,6 +440,21 @@
         "Horse Vision"
       ],
       "openers": []
+    },
+    {
+      "showId": "dfc06dc9",
+      "dateISO": "2027-03-04",
+      "startTime": "8:00 PM",
+      "venueId": "the-chapel",
+      "venueName": "The Chapel",
+      "showUrl": "https://wl.seetickets.us/event/mick-turner-and-papa-m/714849?afflky=TheChapel",
+      "sourceUrl": "https://thechapelsf.com/music/?list1page=1",
+      "headliners": [
+        "Mick Turner and Papa M"
+      ],
+      "openers": [
+        "Josephine Foster"
+      ]
     },
     {
       "showId": "c5b81bac",
