@@ -4,7 +4,7 @@
     "name": "The Independent",
     "calendarUrl": "https://www.theindependentsf.com"
   },
-  "generatedAtISO": "2026-12-15T12:23:57.031Z",
+  "generatedAtISO": "2026-12-16T06:17:02.626Z",
   "shows": [
     {
       "showId": "3117052a",
@@ -1108,6 +1108,19 @@
       "sourceUrl": "https://www.theindependentsf.com",
       "headliners": [
         "Love Letter"
+      ],
+      "openers": []
+    },
+    {
+      "showId": "3ae14589",
+      "dateISO": "2027-04-11",
+      "startTime": "8:00 PM",
+      "venueId": "the-independent",
+      "venueName": "The Independent",
+      "showUrl": "https://www.theindependentsf.com/tm-event/pete-yorn/",
+      "sourceUrl": "https://www.theindependentsf.com",
+      "headliners": [
+        "Pete Yorn"
       ],
       "openers": []
     },

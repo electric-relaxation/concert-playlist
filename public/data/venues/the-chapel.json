@@ -4,7 +4,7 @@
     "name": "The Chapel",
     "calendarUrl": "https://thechapelsf.com/music/?list1page=1"
   },
-  "generatedAtISO": "2026-12-15T12:23:57.031Z",
+  "generatedAtISO": "2026-12-16T06:17:02.626Z",
   "shows": [
     {
       "showId": "3265634e",
@@ -480,6 +480,21 @@
       ],
       "openers": [
         "Beefheart & McQuinn"
+      ]
+    },
+    {
+      "showId": "385540cc",
+      "dateISO": "2027-03-14",
+      "startTime": "8:00 PM",
+      "venueId": "the-chapel",
+      "venueName": "The Chapel",
+      "showUrl": "https://wl.seetickets.us/event/s-carey/713546?afflky=TheChapel",
+      "sourceUrl": "https://thechapelsf.com/music/?list1page=1",
+      "headliners": [
+        "S. Carey"
+      ],
+      "openers": [
+        "Hrishikesh Hirway"
       ]
     },
     {

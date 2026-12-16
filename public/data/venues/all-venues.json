@@ -1,5 +1,5 @@
 {
-  "generatedAtISO": "2026-12-15T12:24:00.448Z",
+  "generatedAtISO": "2026-12-16T06:17:15.761Z",
   "shows": [
     {
       "showId": "91429860",
@@ -1927,6 +1927,21 @@
       ]
     },
     {
+      "showId": "385540cc",
+      "dateISO": "2027-03-14",
+      "startTime": "8:00 PM",
+      "venueId": "the-chapel",
+      "venueName": "The Chapel",
+      "showUrl": "https://wl.seetickets.us/event/s-carey/713546?afflky=TheChapel",
+      "sourceUrl": "https://thechapelsf.com/music/?list1page=1",
+      "headliners": [
+        "S. Carey"
+      ],
+      "openers": [
+        "Hrishikesh Hirway"
+      ]
+    },
+    {
       "showId": "84d7c937",
       "dateISO": "2027-03-14",
       "startTime": "8:00 PM",
@@ -2343,6 +2358,19 @@
       "sourceUrl": "https://www.theindependentsf.com",
       "headliners": [
         "Love Letter"
+      ],
+      "openers": []
+    },
+    {
+      "showId": "3ae14589",
+      "dateISO": "2027-04-11",
+      "startTime": "8:00 PM",
+      "venueId": "the-independent",
+      "venueName": "The Independent",
+      "showUrl": "https://www.theindependentsf.com/tm-event/pete-yorn/",
+      "sourceUrl": "https://www.theindependentsf.com",
+      "headliners": [
+        "Pete Yorn"
       ],
       "openers": []
     },
