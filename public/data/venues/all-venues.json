@@ -1,5 +1,5 @@
 {
-  "generatedAtISO": "2026-12-16T06:17:15.761Z",
+  "generatedAtISO": "2026-12-16T17:44:21.709Z",
   "shows": [
     {
       "showId": "91429860",
@@ -525,22 +525,6 @@
         "Private Event"
       ],
       "openers": []
-    },
-    {
-      "showId": "3117052a",
-      "dateISO": "2026-12-15",
-      "startTime": "8:00 PM",
-      "venueId": "the-independent",
-      "venueName": "The Independent",
-      "showUrl": "https://www.theindependentsf.com/tm-event/labiahead-california-tour-2026/",
-      "sourceUrl": "https://www.theindependentsf.com",
-      "headliners": [
-        "Labiahead – California Tour 2026 – 2 Nights!"
-      ],
-      "openers": [
-        "Charlene Kaye",
-        "Lena Hall & Meg Toohey"
-      ]
     },
     {
       "showId": "09912a7a",
@@ -1500,6 +1484,21 @@
         "Gatta Morta"
       ],
       "openers": []
+    },
+    {
+      "showId": "15540261",
+      "dateISO": "2027-02-16",
+      "startTime": "8:00 PM",
+      "venueId": "the-independent",
+      "venueName": "The Independent",
+      "showUrl": "https://www.theindependentsf.com/tm-event/sawyer-hill/",
+      "sourceUrl": "https://www.theindependentsf.com",
+      "headliners": [
+        "Sawyer Hill"
+      ],
+      "openers": [
+        "Never Ending Fall"
+      ]
     },
     {
       "showId": "110fb198",
@@ -2751,21 +2750,6 @@
         "OSEES"
       ],
       "openers": []
-    },
-    {
-      "showId": "15540261",
-      "dateISO": "2027-10-20",
-      "startTime": "8:00 PM",
-      "venueId": "the-independent",
-      "venueName": "The Independent",
-      "showUrl": "https://www.theindependentsf.com/tm-event/sawyer-hill/",
-      "sourceUrl": "https://www.theindependentsf.com",
-      "headliners": [
-        "POSTPONED – Sawyer Hill"
-      ],
-      "openers": [
-        "Never Ending Fall"
-      ]
     }
   ]
 }
