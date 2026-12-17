@@ -4,24 +4,8 @@
     "name": "The Independent",
     "calendarUrl": "https://www.theindependentsf.com"
   },
-  "generatedAtISO": "2026-12-16T23:42:46.511Z",
+  "generatedAtISO": "2026-12-17T21:42:40.597Z",
   "shows": [
-    {
-      "showId": "675f4639",
-      "dateISO": "2026-12-16",
-      "startTime": "8:00 PM",
-      "venueId": "the-independent",
-      "venueName": "The Independent",
-      "showUrl": "https://www.theindependentsf.com/tm-event/labiahead-california-tour-2026-2-nights/",
-      "sourceUrl": "https://www.theindependentsf.com",
-      "headliners": [
-        "Labiahead – California Tour 2026 – 2 Nights!"
-      ],
-      "openers": [
-        "Charlene Kaye",
-        "Lena Hall & Meg Toohey"
-      ]
-    },
     {
       "showId": "1a0c17a9",
       "dateISO": "2026-12-17",
@@ -322,19 +306,6 @@
       "sourceUrl": "https://www.theindependentsf.com",
       "headliners": [
         "The Brothers Comatose"
-      ],
-      "openers": []
-    },
-    {
-      "showId": "eef26e84",
-      "dateISO": "2027-01-26",
-      "startTime": "8:00 PM",
-      "venueId": "the-independent",
-      "venueName": "The Independent",
-      "showUrl": "https://www.theindependentsf.com/tm-event/the-flatliners/",
-      "sourceUrl": "https://www.theindependentsf.com",
-      "headliners": [
-        "The Flatliners"
       ],
       "openers": []
     },
@@ -1362,6 +1333,19 @@
       "sourceUrl": "https://www.theindependentsf.com",
       "headliners": [
         "EVAN GIIA"
+      ],
+      "openers": []
+    },
+    {
+      "showId": "eef26e84",
+      "dateISO": "2027-10-17",
+      "startTime": "8:00 PM",
+      "venueId": "the-independent",
+      "venueName": "The Independent",
+      "showUrl": "https://www.theindependentsf.com/tm-event/the-flatliners/",
+      "sourceUrl": "https://www.theindependentsf.com",
+      "headliners": [
+        "The Flatliners"
       ],
       "openers": []
     }

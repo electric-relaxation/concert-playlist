@@ -1,5 +1,5 @@
 {
-  "generatedAtISO": "2026-12-16T23:42:49.724Z",
+  "generatedAtISO": "2026-12-17T21:42:43.752Z",
   "shows": [
     {
       "showId": "91429860",
@@ -512,37 +512,6 @@
         "RUBY HAUNT"
       ],
       "openers": []
-    },
-    {
-      "showId": "09912a7a",
-      "dateISO": "2026-12-16",
-      "startTime": "8:00 PM",
-      "venueId": "the-chapel",
-      "venueName": "The Chapel",
-      "showUrl": "https://wl.seetickets.us/event/fred-barchetta-rush-tribute/711661?afflky=TheChapel",
-      "sourceUrl": "https://thechapelsf.com/music/?list1page=1",
-      "headliners": [
-        "Fred Barchetta (Rush Tribute)"
-      ],
-      "openers": [
-        "Dream Off (Aerosmith Tribute)"
-      ]
-    },
-    {
-      "showId": "675f4639",
-      "dateISO": "2026-12-16",
-      "startTime": "8:00 PM",
-      "venueId": "the-independent",
-      "venueName": "The Independent",
-      "showUrl": "https://www.theindependentsf.com/tm-event/labiahead-california-tour-2026-2-nights/",
-      "sourceUrl": "https://www.theindependentsf.com",
-      "headliners": [
-        "Labiahead – California Tour 2026 – 2 Nights!"
-      ],
-      "openers": [
-        "Charlene Kaye",
-        "Lena Hall & Meg Toohey"
-      ]
     },
     {
       "showId": "1a0c17a9",
@@ -1160,19 +1129,6 @@
       "openers": []
     },
     {
-      "showId": "eef26e84",
-      "dateISO": "2027-01-26",
-      "startTime": "8:00 PM",
-      "venueId": "the-independent",
-      "venueName": "The Independent",
-      "showUrl": "https://www.theindependentsf.com/tm-event/the-flatliners/",
-      "sourceUrl": "https://www.theindependentsf.com",
-      "headliners": [
-        "The Flatliners"
-      ],
-      "openers": []
-    },
-    {
       "showId": "afcc8993",
       "dateISO": "2027-01-27",
       "startTime": "8:00 PM",
@@ -1637,6 +1593,21 @@
         "Way Dynamic"
       ],
       "openers": []
+    },
+    {
+      "showId": "2dfca423",
+      "dateISO": "2027-02-25",
+      "startTime": "8:00 PM",
+      "venueId": "the-chapel",
+      "venueName": "The Chapel",
+      "showUrl": "https://wl.seetickets.us/event/broken-compass/714831?afflky=TheChapel",
+      "sourceUrl": "https://thechapelsf.com/music/?list1page=1",
+      "headliners": [
+        "Broken Compass"
+      ],
+      "openers": [
+        "Scott Gates"
+      ]
     },
     {
       "showId": "e6bebf56",
@@ -2748,6 +2719,19 @@
       "sourceUrl": "https://thechapelsf.com/music/?list1page=1",
       "headliners": [
         "OSEES"
+      ],
+      "openers": []
+    },
+    {
+      "showId": "eef26e84",
+      "dateISO": "2027-10-17",
+      "startTime": "8:00 PM",
+      "venueId": "the-independent",
+      "venueName": "The Independent",
+      "showUrl": "https://www.theindependentsf.com/tm-event/the-flatliners/",
+      "sourceUrl": "https://www.theindependentsf.com",
+      "headliners": [
+        "The Flatliners"
       ],
       "openers": []
     }

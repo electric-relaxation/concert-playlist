@@ -4,23 +4,8 @@
     "name": "The Chapel",
     "calendarUrl": "https://thechapelsf.com/music/?list1page=1"
   },
-  "generatedAtISO": "2026-12-16T23:42:46.511Z",
+  "generatedAtISO": "2026-12-17T21:42:40.597Z",
   "shows": [
-    {
-      "showId": "09912a7a",
-      "dateISO": "2026-12-16",
-      "startTime": "8:00 PM",
-      "venueId": "the-chapel",
-      "venueName": "The Chapel",
-      "showUrl": "https://wl.seetickets.us/event/fred-barchetta-rush-tribute/711661?afflky=TheChapel",
-      "sourceUrl": "https://thechapelsf.com/music/?list1page=1",
-      "headliners": [
-        "Fred Barchetta (Rush Tribute)"
-      ],
-      "openers": [
-        "Dream Off (Aerosmith Tribute)"
-      ]
-    },
     {
       "showId": "1f9ed161",
       "dateISO": "2026-12-18",
@@ -414,6 +399,21 @@
         "Sylvie"
       ],
       "openers": []
+    },
+    {
+      "showId": "2dfca423",
+      "dateISO": "2027-02-25",
+      "startTime": "8:00 PM",
+      "venueId": "the-chapel",
+      "venueName": "The Chapel",
+      "showUrl": "https://wl.seetickets.us/event/broken-compass/714831?afflky=TheChapel",
+      "sourceUrl": "https://thechapelsf.com/music/?list1page=1",
+      "headliners": [
+        "Broken Compass"
+      ],
+      "openers": [
+        "Scott Gates"
+      ]
     },
     {
       "showId": "50145783",
