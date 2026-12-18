@@ -4,7 +4,7 @@
     "name": "The Independent",
     "calendarUrl": "https://www.theindependentsf.com"
   },
-  "generatedAtISO": "2026-12-17T21:42:40.597Z",
+  "generatedAtISO": "2026-12-18T07:39:34.269Z",
   "shows": [
     {
       "showId": "1a0c17a9",
@@ -627,7 +627,7 @@
     {
       "showId": "3878a88b",
       "dateISO": "2027-02-26",
-      "startTime": "9:00 PM",
+      "startTime": "8:30 PM",
       "venueId": "the-independent",
       "venueName": "The Independent",
       "showUrl": "https://www.theindependentsf.com/tm-event/jack-kays/",

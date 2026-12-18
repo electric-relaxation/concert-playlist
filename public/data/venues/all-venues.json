@@ -1,5 +1,5 @@
 {
-  "generatedAtISO": "2026-12-17T21:42:43.752Z",
+  "generatedAtISO": "2026-12-18T07:39:37.428Z",
   "shows": [
     {
       "showId": "91429860",
@@ -1623,22 +1623,9 @@
       "openers": []
     },
     {
-      "showId": "50145783",
-      "dateISO": "2027-02-26",
-      "startTime": "9:00 PM",
-      "venueId": "the-chapel",
-      "venueName": "The Chapel",
-      "showUrl": "https://wl.seetickets.us/event/brainstory-and-pearl-and-the-oysters/712994?afflky=TheChapel",
-      "sourceUrl": "https://thechapelsf.com/music/?list1page=1",
-      "headliners": [
-        "Brainstory and Pearl & The Oysters"
-      ],
-      "openers": []
-    },
-    {
       "showId": "3878a88b",
       "dateISO": "2027-02-26",
-      "startTime": "9:00 PM",
+      "startTime": "8:30 PM",
       "venueId": "the-independent",
       "venueName": "The Independent",
       "showUrl": "https://www.theindependentsf.com/tm-event/jack-kays/",
@@ -1650,6 +1637,19 @@
         "Dear Cincinnati",
         "Willowake"
       ]
+    },
+    {
+      "showId": "50145783",
+      "dateISO": "2027-02-26",
+      "startTime": "9:00 PM",
+      "venueId": "the-chapel",
+      "venueName": "The Chapel",
+      "showUrl": "https://wl.seetickets.us/event/brainstory-and-pearl-and-the-oysters/712994?afflky=TheChapel",
+      "sourceUrl": "https://thechapelsf.com/music/?list1page=1",
+      "headliners": [
+        "Brainstory and Pearl & The Oysters"
+      ],
+      "openers": []
     },
     {
       "showId": "5ee9098b",
