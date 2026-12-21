@@ -4,51 +4,8 @@
     "name": "The Independent",
     "calendarUrl": "https://www.theindependentsf.com"
   },
-  "generatedAtISO": "2026-12-18T07:39:34.269Z",
+  "generatedAtISO": "2026-12-21T18:31:54.575Z",
   "shows": [
-    {
-      "showId": "1a0c17a9",
-      "dateISO": "2026-12-17",
-      "startTime": "8:00 PM",
-      "venueId": "the-independent",
-      "venueName": "The Independent",
-      "showUrl": "https://www.theindependentsf.com/tm-event/the-polish-ambassador-2/",
-      "sourceUrl": "https://www.theindependentsf.com",
-      "headliners": [
-        "The Polish Ambassador"
-      ],
-      "openers": [
-        "Elysian Moon"
-      ]
-    },
-    {
-      "showId": "a2cc3f80",
-      "dateISO": "2026-12-18",
-      "startTime": "9:00 PM",
-      "venueId": "the-independent",
-      "venueName": "The Independent",
-      "showUrl": "https://www.theindependentsf.com/tm-event/petey-usa/",
-      "sourceUrl": "https://www.theindependentsf.com",
-      "headliners": [
-        "Petey USA"
-      ],
-      "openers": [
-        "Linus Hablot"
-      ]
-    },
-    {
-      "showId": "1669f7ad",
-      "dateISO": "2026-12-19",
-      "startTime": "9:00 PM",
-      "venueId": "the-independent",
-      "venueName": "The Independent",
-      "showUrl": "https://www.theindependentsf.com/tm-event/the-emo-night-tour-14/",
-      "sourceUrl": "https://www.theindependentsf.com",
-      "headliners": [
-        "The Emo Night Tour"
-      ],
-      "openers": []
-    },
     {
       "showId": "3bb8c0e0",
       "dateISO": "2026-12-23",
@@ -483,6 +440,19 @@
       "sourceUrl": "https://www.theindependentsf.com",
       "headliners": [
         "Ely Oaks"
+      ],
+      "openers": []
+    },
+    {
+      "showId": "1669f7ad",
+      "dateISO": "2027-02-13",
+      "startTime": "9:00 PM",
+      "venueId": "the-independent",
+      "venueName": "The Independent",
+      "showUrl": "https://www.theindependentsf.com/tm-event/the-emo-night-tour-14/",
+      "sourceUrl": "https://www.theindependentsf.com",
+      "headliners": [
+        "The Emo Night Tour"
       ],
       "openers": []
     },
