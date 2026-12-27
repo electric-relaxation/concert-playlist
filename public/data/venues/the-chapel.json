@@ -4,71 +4,8 @@
     "name": "The Chapel",
     "calendarUrl": "https://thechapelsf.com/music/?list1page=1"
   },
-  "generatedAtISO": "2026-12-17T21:42:40.597Z",
+  "generatedAtISO": "2026-12-27T03:53:55.942Z",
   "shows": [
-    {
-      "showId": "1f9ed161",
-      "dateISO": "2026-12-18",
-      "startTime": "7:00 PM",
-      "venueId": "the-chapel",
-      "venueName": "The Chapel",
-      "showUrl": "https://wl.seetickets.us/event/45th-annual-encuentro-del-canto-popular-ft-mireya-ramos/711950?afflky=TheChapel",
-      "sourceUrl": "https://thechapelsf.com/music/?list1page=1",
-      "headliners": [
-        "45th Annual Encuentro Del Canto Popular ft. Mireya Ramos"
-      ],
-      "openers": [
-        "Audiopharmacy",
-        "DJ La Femme Papi",
-        "Gina Madrid",
-        "La Misa Negra"
-      ]
-    },
-    {
-      "showId": "21b7269a",
-      "dateISO": "2026-12-19",
-      "startTime": "8:30 PM",
-      "venueId": "the-chapel",
-      "venueName": "The Chapel",
-      "showUrl": "https://wl.seetickets.us/event/ramones-x/705091?afflky=TheChapel",
-      "sourceUrl": "https://thechapelsf.com/music/?list1page=1",
-      "headliners": [
-        "RAMONES X"
-      ],
-      "openers": [
-        "Living Eyes"
-      ]
-    },
-    {
-      "showId": "407c4b4d",
-      "dateISO": "2026-12-20",
-      "startTime": "8:30 PM",
-      "venueId": "the-chapel",
-      "venueName": "The Chapel",
-      "showUrl": "https://wl.seetickets.us/event/ramones-x/705863?afflky=TheChapel",
-      "sourceUrl": "https://thechapelsf.com/music/?list1page=1",
-      "headliners": [
-        "RAMONES X"
-      ],
-      "openers": [
-        "Living Eyes"
-      ]
-    },
-    {
-      "showId": "b4f0e6a9",
-      "dateISO": "2026-12-23",
-      "startTime": "8:00 PM",
-      "venueId": "the-chapel",
-      "venueName": "The Chapel",
-      "showUrl": "https://wl.seetickets.us/event/the-fabulous-bud-e-luv-christmas-extravaganza/710438?afflky=TheChapel",
-      "sourceUrl": "https://thechapelsf.com/music/?list1page=1",
-      "headliners": [
-        "The Fabulous Bud E. Luv Christmas Extravaganza"
-      ],
-      "openers": [
-        "Lady OFLO"
-      ]
-    },
     {
       "showId": "e5d1ae5e",
       "dateISO": "2026-12-26",
@@ -83,19 +20,6 @@
       "openers": [
         "Kelly McFarling"
       ]
-    },
-    {
-      "showId": "74504699",
-      "dateISO": "2026-12-30",
-      "startTime": "8:00 PM",
-      "venueId": "the-chapel",
-      "venueName": "The Chapel",
-      "showUrl": "https://wl.seetickets.us/event/scientist/714434?afflky=TheChapel",
-      "sourceUrl": "https://thechapelsf.com/music/?list1page=1",
-      "headliners": [
-        "Scientist"
-      ],
-      "openers": []
     },
     {
       "showId": "244a5fc1",
