@@ -4,22 +4,20 @@
     "name": "The Chapel",
     "calendarUrl": "https://thechapelsf.com/music/?list1page=1"
   },
-  "generatedAtISO": "2026-12-27T03:53:55.942Z",
+  "generatedAtISO": "2026-12-28T20:32:12.394Z",
   "shows": [
     {
-      "showId": "e5d1ae5e",
-      "dateISO": "2026-12-26",
+      "showId": "8961a894",
+      "dateISO": "2026-12-30",
       "startTime": "8:00 PM",
       "venueId": "the-chapel",
       "venueName": "The Chapel",
-      "showUrl": "https://wl.seetickets.us/event/chuck-prophet/706760?afflky=TheChapel",
+      "showUrl": "https://wl.seetickets.us/event/canceled-scientist/714434?afflky=TheChapel",
       "sourceUrl": "https://thechapelsf.com/music/?list1page=1",
       "headliners": [
-        "Chuck Prophet"
+        "CANCELED: Scientist"
       ],
-      "openers": [
-        "Kelly McFarling"
-      ]
+      "openers": []
     },
     {
       "showId": "244a5fc1",
