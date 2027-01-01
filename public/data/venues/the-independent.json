@@ -4,54 +4,8 @@
     "name": "The Independent",
     "calendarUrl": "https://www.theindependentsf.com"
   },
-  "generatedAtISO": "2026-12-22T01:09:33.411Z",
+  "generatedAtISO": "2027-01-01T01:06:56.951Z",
   "shows": [
-    {
-      "showId": "3bb8c0e0",
-      "dateISO": "2026-12-23",
-      "startTime": "8:00 PM",
-      "venueId": "the-independent",
-      "venueName": "The Independent",
-      "showUrl": "https://www.theindependentsf.com/tm-event/ray-and-paul-2/",
-      "sourceUrl": "https://www.theindependentsf.com",
-      "headliners": [
-        "Ray and Paul"
-      ],
-      "openers": [
-        "Eternal Wave",
-        "Jamsoe"
-      ]
-    },
-    {
-      "showId": "5e3eaef5",
-      "dateISO": "2026-12-30",
-      "startTime": "9:00 PM",
-      "venueId": "the-independent",
-      "venueName": "The Independent",
-      "showUrl": "https://www.theindependentsf.com/tm-event/thievery-corporation-2/",
-      "sourceUrl": "https://www.theindependentsf.com",
-      "headliners": [
-        "Thievery Corporation"
-      ],
-      "openers": [
-        "Alex Unger"
-      ]
-    },
-    {
-      "showId": "fd6684e7",
-      "dateISO": "2026-12-31",
-      "startTime": "9:00 PM",
-      "venueId": "the-independent",
-      "venueName": "The Independent",
-      "showUrl": "https://www.theindependentsf.com/tm-event/thievery-corporation/",
-      "sourceUrl": "https://www.theindependentsf.com",
-      "headliners": [
-        "Thievery Corporation"
-      ],
-      "openers": [
-        "Alex Unger"
-      ]
-    },
     {
       "showId": "f6b1df1c",
       "dateISO": "2027-01-02",
@@ -1319,6 +1273,21 @@
         "The Flatliners"
       ],
       "openers": []
+    },
+    {
+      "showId": "fd6684e7",
+      "dateISO": "2027-12-31",
+      "startTime": "9:00 PM",
+      "venueId": "the-independent",
+      "venueName": "The Independent",
+      "showUrl": "https://www.theindependentsf.com/tm-event/thievery-corporation/",
+      "sourceUrl": "https://www.theindependentsf.com",
+      "headliners": [
+        "Thievery Corporation"
+      ],
+      "openers": [
+        "Alex Unger"
+      ]
     }
   ]
 }

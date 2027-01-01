@@ -1,5 +1,5 @@
 {
-  "generatedAtISO": "2026-12-31T03:20:12.439Z",
+  "generatedAtISO": "2027-01-01T01:06:59.814Z",
   "shows": [
     {
       "showId": "91429860",
@@ -525,83 +525,6 @@
         "MILK & BONE"
       ],
       "openers": []
-    },
-    {
-      "showId": "3bb8c0e0",
-      "dateISO": "2026-12-23",
-      "startTime": "8:00 PM",
-      "venueId": "the-independent",
-      "venueName": "The Independent",
-      "showUrl": "https://www.theindependentsf.com/tm-event/ray-and-paul-2/",
-      "sourceUrl": "https://www.theindependentsf.com",
-      "headliners": [
-        "Ray and Paul"
-      ],
-      "openers": [
-        "Eternal Wave",
-        "Jamsoe"
-      ]
-    },
-    {
-      "showId": "8961a894",
-      "dateISO": "2026-12-30",
-      "startTime": "8:00 PM",
-      "venueId": "the-chapel",
-      "venueName": "The Chapel",
-      "showUrl": "https://wl.seetickets.us/event/canceled-scientist/714434?afflky=TheChapel",
-      "sourceUrl": "https://thechapelsf.com/music/?list1page=1",
-      "headliners": [
-        "CANCELED: Scientist"
-      ],
-      "openers": []
-    },
-    {
-      "showId": "5e3eaef5",
-      "dateISO": "2026-12-30",
-      "startTime": "9:00 PM",
-      "venueId": "the-independent",
-      "venueName": "The Independent",
-      "showUrl": "https://www.theindependentsf.com/tm-event/thievery-corporation-2/",
-      "sourceUrl": "https://www.theindependentsf.com",
-      "headliners": [
-        "Thievery Corporation"
-      ],
-      "openers": [
-        "Alex Unger"
-      ]
-    },
-    {
-      "showId": "244a5fc1",
-      "dateISO": "2026-12-31",
-      "startTime": "9:00 PM",
-      "venueId": "the-chapel",
-      "venueName": "The Chapel",
-      "showUrl": "https://wl.seetickets.us/event/the-lemon-twigs/707220?afflky=TheChapel",
-      "sourceUrl": "https://thechapelsf.com/music/?list1page=1",
-      "headliners": [
-        "The Lemon Twigs"
-      ],
-      "openers": [
-        "Candle",
-        "DJ Matt Stout",
-        "Tchotchke",
-        "Visuals by Zack Rodell"
-      ]
-    },
-    {
-      "showId": "fd6684e7",
-      "dateISO": "2026-12-31",
-      "startTime": "9:00 PM",
-      "venueId": "the-independent",
-      "venueName": "The Independent",
-      "showUrl": "https://www.theindependentsf.com/tm-event/thievery-corporation/",
-      "sourceUrl": "https://www.theindependentsf.com",
-      "headliners": [
-        "Thievery Corporation"
-      ],
-      "openers": [
-        "Alex Unger"
-      ]
     },
     {
       "showId": "57f91024",
@@ -2628,6 +2551,40 @@
         "The Flatliners"
       ],
       "openers": []
+    },
+    {
+      "showId": "244a5fc1",
+      "dateISO": "2027-12-31",
+      "startTime": "9:00 PM",
+      "venueId": "the-chapel",
+      "venueName": "The Chapel",
+      "showUrl": "https://wl.seetickets.us/event/the-lemon-twigs/707220?afflky=TheChapel",
+      "sourceUrl": "https://thechapelsf.com/music/?list1page=1",
+      "headliners": [
+        "The Lemon Twigs"
+      ],
+      "openers": [
+        "Candle",
+        "DJ Matt Stout",
+        "DJ Paul Costuros",
+        "Tchotchke",
+        "Visuals by Zack Rodell"
+      ]
+    },
+    {
+      "showId": "fd6684e7",
+      "dateISO": "2027-12-31",
+      "startTime": "9:00 PM",
+      "venueId": "the-independent",
+      "venueName": "The Independent",
+      "showUrl": "https://www.theindependentsf.com/tm-event/thievery-corporation/",
+      "sourceUrl": "https://www.theindependentsf.com",
+      "headliners": [
+        "Thievery Corporation"
+      ],
+      "openers": [
+        "Alex Unger"
+      ]
     }
   ]
 }
