@@ -4,7 +4,7 @@
     "name": "The Independent",
     "calendarUrl": "https://www.theindependentsf.com"
   },
-  "generatedAtISO": "2027-01-01T01:06:56.951Z",
+  "generatedAtISO": "2027-01-01T09:10:26.529Z",
   "shows": [
     {
       "showId": "f6b1df1c",
@@ -1273,21 +1273,6 @@
         "The Flatliners"
       ],
       "openers": []
-    },
-    {
-      "showId": "fd6684e7",
-      "dateISO": "2027-12-31",
-      "startTime": "9:00 PM",
-      "venueId": "the-independent",
-      "venueName": "The Independent",
-      "showUrl": "https://www.theindependentsf.com/tm-event/thievery-corporation/",
-      "sourceUrl": "https://www.theindependentsf.com",
-      "headliners": [
-        "Thievery Corporation"
-      ],
-      "openers": [
-        "Alex Unger"
-      ]
     }
   ]
 }
