@@ -4,7 +4,7 @@
     "name": "The Chapel",
     "calendarUrl": "https://thechapelsf.com/music/?list1page=1"
   },
-  "generatedAtISO": "2027-01-01T01:06:56.951Z",
+  "generatedAtISO": "2027-01-01T17:52:57.590Z",
   "shows": [
     {
       "showId": "57f91024",
@@ -681,25 +681,6 @@
         "OSEES"
       ],
       "openers": []
-    },
-    {
-      "showId": "244a5fc1",
-      "dateISO": "2027-12-31",
-      "startTime": "9:00 PM",
-      "venueId": "the-chapel",
-      "venueName": "The Chapel",
-      "showUrl": "https://wl.seetickets.us/event/the-lemon-twigs/707220?afflky=TheChapel",
-      "sourceUrl": "https://thechapelsf.com/music/?list1page=1",
-      "headliners": [
-        "The Lemon Twigs"
-      ],
-      "openers": [
-        "Candle",
-        "DJ Matt Stout",
-        "DJ Paul Costuros",
-        "Tchotchke",
-        "Visuals by Zack Rodell"
-      ]
     }
   ]
 }
